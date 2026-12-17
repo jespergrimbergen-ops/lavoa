@@ -95,7 +95,7 @@ svg{width:20px;height:20px;flex:none}
 .svc p{color:var(--mut)}
 .svc li.hot{background:var(--soft);margin:0 -1.5rem;padding-inline:1.5rem;border-bottom-color:transparent}
 .svc .tag{display:inline-block;margin-top:.6rem;background:var(--ink);color:#fff;font-weight:700;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;padding:.25rem .55rem}
-@media (width<=800px){.svc li{grid-template-columns:56px 1fr;gap:.4rem 1rem}.svc .n{font-size:1.8rem;grid-row:span 2}.svc li.hot{margin:0 -1rem;padding-inline:1rem}}
+@media (width<=800px){.svc h3{font-size:1.25rem;font-stretch:100%;overflow-wrap:break-word}.svc li{grid-template-columns:56px minmax(0,1fr);gap:.4rem 1rem}.svc .n{font-size:1.8rem;grid-row:span 2}.svc li.hot{margin:0 -1rem;padding-inline:1rem}}
 
 /* steps */
 .steps-sec{background:var(--o);color:var(--ink)}
@@ -303,10 +303,10 @@ table.hours{width:100%;margin-top:1.6rem;border-collapse:collapse;font-size:1.05
   </div>
 </footer>
 
-<div class="mbar">
+<nav class="mbar" aria-label="Pikayhteys">
   <a class="btn" href="tel:+358405735202"><svg aria-hidden="true"><use href="#i-ph"/></svg>Soita</a>
   <a class="btn line" href="https://wa.me/358405735202" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp<span class="sr"> (avautuu uuteen välilehteen)</span></a>
-</div>
+</nav>
 
 <script>
 (function(){

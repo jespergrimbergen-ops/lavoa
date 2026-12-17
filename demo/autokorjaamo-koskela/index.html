@@ -79,9 +79,9 @@ svg{width:20px;height:20px;flex:none}
 @media (width<=760px){.promise{grid-template-columns:1fr}}
 
 .svc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4rem;align-items:start}
-.svc ul{list-style:none;margin:0;padding:0;border-top:2px solid var(--navy)}
-.svc li{display:flex;justify-content:space-between;gap:1rem;padding:1.15rem 0;border-bottom:1px solid var(--line);font-family:"Fraunces",serif;font-size:1.45rem;font-weight:600;color:var(--navy)}
-.svc li span{font-family:"Work Sans";font-size:.95rem;font-weight:400;color:var(--mut);text-align:right;align-self:center}
+.svc > ul{list-style:none;margin:0;padding:0;border-top:2px solid var(--navy)}
+.svc > ul > li{display:flex;justify-content:space-between;gap:1rem;padding:1.15rem 0;border-bottom:1px solid var(--line);font-family:"Fraunces",serif;font-size:1.45rem;font-weight:600;color:var(--navy)}
+.svc > ul > li span{font-family:"Work Sans";font-size:.95rem;font-weight:400;color:var(--mut);text-align:right;align-self:center}
 .body-panel{background:var(--deep);color:#fff;border-radius:12px;padding:2.4rem}
 .body-panel .ey{color:var(--gold)}
 .body-panel h3{margin-top:.8rem;font-size:clamp(1.8rem,3vw,2.4rem)}
@@ -277,7 +277,7 @@ table.h{width:100%;margin-top:1.2rem;border-collapse:collapse}
     <span>Esikatseluversio</span>
   </div>
 </footer>
-<div class="mbar"><a class="btn" href="tel:+35893867623"><svg aria-hidden="true"><use href="#i-ph"/></svg>Soita 09 386 7623</a></div>
+<nav class="mbar" aria-label="Pikayhteys"><a class="btn" href="tel:+35893867623"><svg aria-hidden="true"><use href="#i-ph"/></svg>Soita 09 386 7623</a></nav>
 <script>window.AUKI={1:[480,960],2:[480,960],3:[480,960],4:[480,960],5:[480,960]};</script>
 <script src="sivu.js"></script>
 </body>

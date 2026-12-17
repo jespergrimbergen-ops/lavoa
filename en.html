@@ -155,6 +155,9 @@ main .wrap[id]:not(.contact-grid){scroll-margin-top:1rem}
 .msg[open] summary:after{transform:translateY(2px) rotate(225deg)}
 .msg summary:hover{color:var(--accent-soft)}
 .msg summary:focus-visible,.msg .field input:focus-visible,.msg .field textarea:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+/* dark booking calendar */
+.cal-panel{background:#0c234d;color:var(--on-night);box-shadow:0 40px 70px -35px #000c,0 0 0 1px #ffffff1f}
+.cal-loading{color:var(--on-night-2)}
 .msg-form{padding:.25rem 0 .5rem}
 .booking .msg .hint{color:var(--on-night-2);margin:0 0 1.1rem;font-size:.95rem}
 @media (width>=640px){.booking .msg .fgrid{grid-template-columns:1fr 1fr}}
@@ -197,12 +200,9 @@ main .wrap[id]:not(.contact-grid){scroll-margin-top:1rem}
     if (started) return; started = true;
     (function (C, A, L) { var p = function (a, ar) { a.q.push(ar); }; var d = C.document; C.Cal = C.Cal || function () { var cal = C.Cal; var ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { var api = function () { p(api, arguments); }; var namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
     Cal("init", "demo", { origin: "https://cal.com" });
-    Cal.ns.demo("inline", { elementOrSelector: "#cal-inline", calLink: "lavoa/15-minute-demo-call", config: { layout: "month_view", theme: "light" } });
-    Cal.ns.demo("ui", { theme: "light", layout: "month_view", hideEventTypeDetails: true,
-      cssVarsPerTheme: { light: { "cal-brand": "#10357a", "cal-brand-emphasis": "#1a4796", "cal-brand-text": "#ffffff",
-        "cal-bg-emphasis": "#e8effa", "cal-bg-subtle": "#f3f6fb", "cal-bg-muted": "#f3f6fb",
-        "cal-border": "#c9d4e6", "cal-border-subtle": "#dce3ef", "cal-border-booker": "#ffffff",
-        "cal-text": "#46546e", "cal-text-emphasis": "#0a1630", "cal-text-subtle": "#46546e", "cal-text-muted": "#7a879e" } } });
+    Cal.ns.demo("inline", { elementOrSelector: "#cal-inline", calLink: "lavoa/15-minute-demo-call", config: { layout: "month_view", theme: "dark" } });
+    Cal.ns.demo("ui", { theme: "dark", layout: "month_view", hideEventTypeDetails: true,
+      cssVarsPerTheme: { dark: { "cal-brand": "#3d7cf2", "cal-brand-emphasis": "#5a92f5", "cal-brand-text": "#ffffff", "cal-bg": "#0c234d", "cal-bg-emphasis": "#183873", "cal-bg-subtle": "#112b5d", "cal-bg-muted": "#0c234d", "cal-border": "#2b4680", "cal-border-subtle": "#1f3a6c", "cal-border-booker": "#0c234d", "cal-border-emphasis": "#3d5a95", "cal-text": "#d3def2", "cal-text-emphasis": "#ffffff", "cal-text-subtle": "#b4c3de", "cal-text-muted": "#8798bb" } } });
   }
   if ("IntersectionObserver" in window) {
     var io = new IntersectionObserver(function(entries){

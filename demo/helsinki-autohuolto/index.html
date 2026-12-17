@@ -249,22 +249,6 @@ p{margin:0}
 @media (width<=960px){.steps{grid-template-columns:1fr 1fr;gap:2rem 1.25rem}}
 @media (width<=560px){.steps{grid-template-columns:1fr}.steps li{display:grid;grid-template-columns:52px 1fr;column-gap:1rem}.steps li::before{grid-row:span 2}.steps h3{margin-top:.3rem}}
 
-.transparency{display:grid;grid-template-columns:1fr minmax(0,440px);gap:3.5rem;align-items:center;margin-top:clamp(3.5rem,7vw,5.5rem);padding-top:clamp(3.5rem,7vw,5.5rem);border-top:1px solid #ffffff1f}
-.transparency h2{font-size:clamp(2rem,4vw,3rem);margin-top:.8rem;color:#fff}
-.transparency p{margin-top:1rem;font-size:1.15rem;color:var(--on-night-2);max-width:34rem}
-.transparency .btn{margin-top:1.75rem}
-.receipt{position:relative;background:#fff;color:var(--ink);padding:1.75rem 1.75rem 1.5rem;border:3px solid var(--ink);box-shadow:12px 12px 0 var(--red);transform:rotate(-1.2deg)}
-.receipt-tag{position:absolute;top:-3px;right:-3px;background:var(--ink);color:#fff;font-family:var(--head);font-weight:600;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:.35rem .7rem}
-.receipt h3{font-size:1.5rem}
-.receipt .receipt-plate{font-family:var(--head);font-weight:600;letter-spacing:.08em;color:var(--muted);font-size:.95rem;margin-top:.15rem}
-.receipt ul{list-style:none;margin:1.1rem 0 0;padding:0}
-.receipt li{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;padding:.8rem 0;border-bottom:2px dashed var(--line)}
-.receipt li b{font-family:var(--head);font-weight:600;font-size:1.2rem;text-transform:uppercase;letter-spacing:.02em}
-.receipt li span{color:var(--muted);text-align:right;font-size:.98rem}
-.receipt li.total{border-bottom:0;padding-top:1rem}
-.receipt li.total b{font-size:1.5rem}
-.receipt li.total span{color:var(--ink);font-weight:600}
-@media (width<=900px){.transparency{grid-template-columns:1fr;gap:3rem}.receipt{transform:none;margin-right:12px}}
 
 /* arvostelut */
 .reviews{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:3rem;align-items:start}
@@ -542,23 +526,6 @@ p{margin:0}
       <li><h3>Työ tehdään takuulla</h3><p>Töillä ja osilla on 12 kuukauden takuu.</p></li>
     </ol>
 
-    <div class="transparency">
-      <div>
-        <p class="eyebrow">Tarjous</p>
-        <h2>Näet, mistä maksat</h2>
-        <p>Tarjouksessa työ ja osat ovat omilla riveillään. Tiedät, mistä summa muodostuu, ennen kuin mitään tehdään.</p>
-      </div>
-      <div class="receipt" role="img" aria-label="Malli tarjouksen rakenteesta: työ, osat ja yhteensä omilla riveillään">
-        <span class="receipt-tag" aria-hidden="true">Malli</span>
-        <h3 aria-hidden="true">Tarjous</h3>
-        <p class="receipt-plate" aria-hidden="true">Rekisterinumero ABC-123</p>
-        <ul aria-hidden="true">
-          <li><b>Työ</b><span>oma rivi, oma hinta</span></li>
-          <li><b>Osat</b><span>jokainen osa eriteltynä</span></li>
-          <li class="total"><b>Yhteensä</b><span>tiedossa ennen töitä</span></li>
-        </ul>
-      </div>
-    </div>
   </div>
 </section>
 

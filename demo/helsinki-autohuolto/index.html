@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Autohuolto ja autokorjaamo Helsinki, Konala | Helsinki Autohuolto</title>
+<meta name="description" content="Autohuolto ja -korjaus Konalassa, Päiväläisentie 2. Kaikki automerkit, työ ja osat eriteltynä tarjouksessa, 12 kuukauden takuu töille ja osille. Öljynvaihto alk. 40 €. Soita 040 661 7027.">
+<link rel="canonical" href="https://www.helsinkiautohuolto.fi/">
+<meta name="theme-color" content="#232325">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fi_FI">
+<meta property="og:site_name" content="Helsinki Autohuolto">
+<meta property="og:title" content="Helsinki Autohuolto – autohuolto ja -korjaus Konalassa">
+<meta property="og:description" content="Kaikki automerkit. Työ ja osat eriteltynä tarjouksessa. 12 kuukauden takuu töille ja osille.">
+<meta property="og:url" content="https://www.helsinkiautohuolto.fi/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23232325'/%3E%3Cpath d='M13 6h7l-6 20H7z' fill='%23e43d30'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/oswald.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Helsinki Autohuolto",
+  "legalName": "Helsinki Autokorjaus Päiväläisentie Oy",
+  "url": "https://www.helsinkiautohuolto.fi/",
+  "telephone": "+358406617027",
+  "email": "asiakaspalvelu@helsinkiautohuolto.fi",
+  "priceRange": "€€",
+  "areaServed": "Helsinki",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Päiväläisentie 2",
+    "postalCode": "00390",
+    "addressLocality": "Helsinki",
+    "addressCountry": "FI"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "09:00", "closes": "14:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "09:00", "closes": "12:00" }
+  ]
+}
+</script>
+<style>
+@font-face{font-family:"Oswald";src:url(fonts/oswald.woff2) format("woff2");font-weight:200 700;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url(fonts/source-sans-3.woff2) format("woff2");font-weight:200 900;font-display:swap}
+
+:root{
+  --red:#e43d30;          /* isot pinnat ja grafiikka */
+  --red-ink:#c4291e;      /* painikkeet ja linkit: valkoinen teksti 5,4:1 */
+  --red-dark:#a5211a;
+  --ink:#1c1c1e;
+  --night:#232325;
+  --night-2:#2e2e31;
+  --paper:#f6f3ee;
+  --card:#fff;
+  --line:#e2dcd2;
+  --muted:#5b5852;
+  --on-night:#f4f1ec;
+  --on-night-2:#c9c4bb;
+  --ok:#2f9e5b;
+  --head:"Oswald","Arial Narrow",sans-serif;
+  --body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --header-h:64px;
+  --wrap:1200px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 12px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;font-family:var(--body);font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--paper);text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:700;text-transform:uppercase;line-height:1.02;letter-spacing:.005em;margin:0}
+p{margin:0}
+:focus-visible{outline:3px solid #2f6fdf;outline-offset:3px}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:1rem;top:-4rem;z-index:100;background:var(--ink);color:#fff;padding:.7rem 1rem;font-weight:700;border-radius:4px}
+.skip:focus{top:.75rem}
+.wrap{width:min(100% - 2.5rem,var(--wrap));margin-inline:auto}
+@media (width<=600px){.wrap{width:calc(100% - 2rem)}}
+
+/* ---------- painikkeet ---------- */
+.btn{--bg:var(--red-ink);--fg:#fff;--bd:var(--red-ink);display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:52px;padding:.8rem 1.4rem;border:2px solid var(--bd);border-radius:3px;background:var(--bg);color:var(--fg);font-family:var(--head);font-weight:600;font-size:1.05rem;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .15s,border-color .15s,color .15s,transform .15s}
+.btn:hover{--bg:var(--red-dark);--bd:var(--red-dark)}
+.btn:active{transform:translateY(1px)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-dark{--bg:var(--ink);--bd:var(--ink)}
+.btn-dark:hover{--bg:#000;--bd:#000}
+.btn-ghost{--bg:transparent;--fg:var(--ink);--bd:var(--ink)}
+.btn-ghost:hover{--bg:var(--ink);--fg:#fff;--bd:var(--ink)}
+.btn-light{--bg:#fff;--fg:var(--ink);--bd:#fff}
+.btn-light:hover{--bg:var(--paper);--bd:var(--paper)}
+.arrow{transition:transform .15s}
+.btn:hover .arrow,.link:hover .arrow{transform:translateX(3px)}
+.link{display:inline-flex;align-items:center;gap:.4rem;font-family:var(--head);font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--red-ink);text-decoration:none}
+.link svg{width:16px;height:16px;flex:none}
+.link:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* ---------- yläpalkki ---------- */
+.top{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);box-shadow:inset 0 3px 0 var(--red)}
+.top .wrap{height:var(--header-h);display:flex;align-items:center;gap:1.5rem}
+.brand{display:flex;align-items:center;gap:.55rem;text-decoration:none;font-family:var(--head);font-weight:700;font-size:1.2rem;letter-spacing:.03em;text-transform:uppercase;white-space:nowrap;color:var(--ink)}
+.brand-mark{width:14px;height:24px;background:var(--red);transform:skewX(-16deg)}
+.nav{display:flex;gap:1.4rem;margin-left:.5rem}
+.nav a{white-space:nowrap;font-weight:600;font-size:.98rem;text-decoration:none;color:#38362f;padding:.4rem 0;border-bottom:2px solid transparent}
+.nav a:hover{border-color:var(--red)}
+.top-right{margin-left:auto;display:flex;align-items:center;gap:1.1rem}
+.status{display:inline-flex;align-items:center;gap:.45rem;font-size:.92rem;color:var(--muted);white-space:nowrap}
+.dot{width:9px;height:9px;border-radius:50%;background:#a19c93;flex:none}
+.is-open .dot{background:var(--ok);box-shadow:0 0 0 3px #2f9e5b2e}
+.top-phone{display:inline-flex;align-items:center;gap:.4rem;font-family:var(--head);font-weight:600;font-size:1.08rem;letter-spacing:.02em;text-decoration:none;white-space:nowrap}
+.top-phone svg{width:17px;height:17px;color:var(--red-ink)}
+.top .btn{white-space:nowrap;min-height:42px;padding:.45rem 1rem;font-size:.95rem}
+.menu-btn{display:none;align-items:center;gap:.5rem;min-height:44px;padding:0 .85rem;background:#fff;border:2px solid var(--ink);border-radius:3px;font-family:var(--head);font-weight:600;font-size:.98rem;text-transform:uppercase;letter-spacing:.04em;color:var(--ink);cursor:pointer}
+.menu-btn svg{width:20px;height:20px;flex:none}
+@media (width<=960px){
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;margin:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 18px 30px -18px #0005;padding:.5rem 1.25rem 1.25rem}
+  .nav.open{display:flex}
+  .nav a{padding:.95rem 0;border-bottom:1px solid var(--line);font-size:1.1rem}
+  .nav a:hover{border-color:var(--line);color:var(--red-ink)}
+  .menu-btn{display:inline-flex}
+  .top .btn{display:none}
+}
+@media (width<=600px){
+  .top-phone span{display:none}
+  .top-phone{width:44px;height:44px;justify-content:center;border:2px solid var(--line);border-radius:3px}
+  .top-right{gap:.6rem}
+  .brand{font-size:1.08rem}
+}
+@media (width<=600px){.menu-btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}.menu-btn{padding:0;width:44px;justify-content:center}}
+@media (width<=359px){.brand{font-size:.98rem;letter-spacing:.01em}.brand-mark{width:11px}.top .wrap{gap:.75rem}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:var(--night);color:var(--on-night);overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0 0 0 auto;width:44%;background:var(--red);clip-path:polygon(22% 0,100% 0,100% 100%,0 100%);z-index:-1}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(-45deg,var(--red) 0 14px,var(--night) 14px 28px);opacity:.9}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:3.5rem;align-items:center;padding:4.5rem 0 5rem}
+.eyebrow{display:flex;align-items:center;gap:.55rem;font-family:var(--head);font-weight:600;font-size:.9rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red-ink)}
+.eyebrow::before{content:"";width:9px;height:16px;background:var(--red);transform:skewX(-16deg);flex:none}
+.hero .eyebrow{color:var(--on-night-2)}
+.hero h1{font-size:clamp(2.5rem,5.3vw,4.1rem);color:#fff;margin-top:1rem}
+.hero h1 .mark-line{display:block;margin-top:.24em;line-height:1.34}
+.hero h1 .mark{background:var(--red);padding:.08em .16em .02em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.nw{white-space:nowrap}
+.hero .lead{margin-top:1.5rem;font-size:1.2rem;line-height:1.55;color:var(--on-night);max-width:36rem}
+.hero .lead strong{color:#fff}
+.plate-form{margin-top:2rem;display:flex;gap:.75rem;flex-wrap:wrap;max-width:36rem}
+.plate{position:relative;display:flex;align-items:stretch;flex:1 1 250px;height:60px;background:#fff;border:3px solid #111;border-radius:6px;overflow:hidden;box-shadow:0 0 0 2px #fff}
+.plate-eu{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:2px;width:38px;flex:none;background:#0f3e9e;color:#fff;padding-bottom:6px;font-family:var(--body);font-weight:700;font-size:.72rem;letter-spacing:.02em}
+.plate-eu svg{width:20px;height:20px;margin-bottom:auto;margin-top:6px}
+.plate input{width:100%;min-width:0;border:0;padding:0 .9rem;font-family:var(--head);font-weight:600;font-size:2rem;letter-spacing:.08em;text-transform:uppercase;color:#111;background:transparent}
+.plate input::placeholder{color:#b9b4ab}
+.plate input:focus{outline:none}
+.plate:focus-within{box-shadow:0 0 0 2px #fff,0 0 0 5px #2f6fdf}
+.plate-form .btn{height:60px;flex:0 0 auto}
+.hero-alt{margin-top:1.4rem;display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.6rem;font-size:1rem;color:var(--on-night-2)}
+.hero-alt a{display:inline-flex;align-items:center;gap:.45rem;color:#fff;font-family:var(--head);font-weight:600;font-size:1.15rem;letter-spacing:.03em;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:5px}
+.hero-alt a svg{width:18px;height:18px;color:var(--red)}
+.stars{display:inline-flex;gap:2px;color:#f5b301}
+.stars svg{width:17px;height:17px}
+.star-part{position:relative;display:inline-block;color:#ffffff3d}
+.star-part > span{position:absolute;top:0;left:0;bottom:0;width:70%;overflow:hidden;color:#f5b301}
+.rating-inline{display:inline-flex;align-items:center;gap:.5rem}
+
+.today{background:#fff;color:var(--ink);border-radius:4px;padding:1.75rem;box-shadow:0 30px 60px -30px #000c;position:relative}
+.today::before{content:"";position:absolute;left:0;top:0;width:100%;height:6px;background:var(--ink)}
+.today h2{font-size:1.5rem;letter-spacing:.02em}
+.today-status{display:flex;align-items:center;gap:.6rem;margin-top:.9rem;padding:.75rem .9rem;background:var(--paper);border-radius:3px;font-weight:600}
+.today-status .dot{width:11px;height:11px}
+.today dl{margin:1.1rem 0 0;display:grid;gap:.95rem}
+.today dt{font-family:var(--head);font-weight:600;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.today dd{margin:.15rem 0 0;font-size:1.05rem}
+.today dd a{font-weight:600}
+.today .note{margin-top:1.25rem;padding-top:1.1rem;border-top:1px solid var(--line);font-size:.98rem;color:var(--muted)}
+.today .note strong{color:var(--ink)}
+@media (width<=960px){
+  .hero::before{width:100%;height:120px;top:auto;bottom:0;clip-path:polygon(0 45%,100% 0,100% 100%,0 100%)}
+  .hero .wrap{grid-template-columns:minmax(0,1fr);gap:2.5rem;padding:3rem 0 3.5rem}
+}
+@media (width<=600px){
+  .hero .wrap{padding:2.25rem 0 3rem}
+  .hero .lead{font-size:1.1rem}
+  .plate-form .btn{width:100%}
+  .today{padding:1.4rem}
+}
+
+/* ---------- luvut ---------- */
+.facts{background:var(--red-ink);color:#fff}
+.facts ul{list-style:none;margin:0;padding:2.2rem 0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+.facts li{border-left:3px solid #ffffff73;padding-left:1rem}
+.facts b{display:block;font-family:var(--head);font-weight:700;font-size:clamp(2rem,3.6vw,2.8rem);line-height:1;text-transform:uppercase}
+.facts span{display:block;margin-top:.45rem;font-family:var(--head);font-weight:500;font-size:.98rem;letter-spacing:.06em;text-transform:uppercase;line-height:1.3}
+@media (width<=800px){.facts ul{grid-template-columns:1fr 1fr;gap:1.6rem 1rem}}
+
+/* ---------- osiot ---------- */
+.section{padding:clamp(4rem,8vw,6.5rem) 0}
+.section[id]{scroll-margin-top:calc(-7px - clamp(4rem,8vw,6.5rem))}
+@media (width<=800px){.section[id]{scroll-margin-top:-71px}}
+.section-head{max-width:46rem;margin-bottom:2.75rem}
+.section-head h2{font-size:clamp(2.2rem,4.6vw,3.5rem);margin-top:.8rem}
+.section-head p{margin-top:1.1rem;font-size:1.15rem;color:var(--muted)}
+.white{background:#fff}
+.dark{background:var(--night);color:var(--on-night)}
+.dark .section-head p{color:var(--on-night-2)}
+.dark .eyebrow{color:var(--on-night-2)}
+
+/* hinnat */
+.prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;list-style:none;margin:0;padding:0}
+.price{background:#fff;border-top:5px solid var(--ink);padding:1.35rem 1.4rem 1.4rem;display:flex;flex-direction:column;min-height:158px}
+.price h3{font-size:1.15rem;letter-spacing:.03em}
+.price .amount{margin-top:auto;padding-top:1rem;font-family:var(--head);font-weight:700;font-size:2.9rem;line-height:1;display:flex;align-items:baseline;gap:.35rem}
+.price .amount small{font-size:.95rem;font-weight:600;letter-spacing:.06em;color:var(--muted)}
+.price .amount .eur{font-size:1.6rem}
+.price.quote{border-top-color:var(--red)}
+.price.quote .link{margin-top:auto;padding-top:1rem;font-size:1.1rem}
+.price-notes{margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between}
+.price-notes p{color:var(--muted);max-width:42rem}
+@media (width<=900px){.prices{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.price h3{overflow-wrap:break-word}
+.price.quote .link{white-space:nowrap}
+@media (width<=900px){.price.quote{grid-column:1/-1;min-height:0;flex-direction:row;align-items:center;justify-content:space-between;gap:1rem;padding:1.05rem 1.2rem;border-top-width:0;border-left:5px solid var(--red)}.price.quote .link{margin:0;padding:0;font-size:1rem}}
+@media (width<=420px){.price{padding:1.1rem;min-height:140px}.price h3{font-size:1.02rem}.price .amount{font-size:2.3rem}}
+
+/* palvelut */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.service{background:var(--paper);border-top:5px solid var(--ink);padding:2rem 1.75rem;display:flex;flex-direction:column}
+.service.hl{background:var(--night);color:var(--on-night);border-top-color:var(--red)}
+.service.hl p{color:var(--on-night-2)}
+.service .tag{font-family:var(--head);font-weight:600;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red-ink)}
+.service.hl .tag{color:#ff8a80}
+.service h3{font-size:1.85rem;margin-top:.5rem}
+.service p{margin-top:1rem;color:#46433d}
+.service .btn{margin-top:auto;align-self:flex-start}
+.service .spacer{flex:1;min-height:1.5rem}
+@media (width<=960px){.services{grid-template-columns:1fr}}
+
+/* näin toimimme */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;counter-reset:s}
+.steps li{counter-increment:s;border-top:2px solid #ffffff2b;padding-top:1.25rem}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:52px;height:52px;background:var(--red);color:#fff;font-family:var(--head);font-weight:700;font-size:1.7rem}
+.steps h3{font-size:1.35rem;margin-top:1.1rem;color:#fff}
+.steps p{margin-top:.55rem;color:var(--on-night-2)}
+@media (width<=960px){.steps{grid-template-columns:1fr 1fr;gap:2rem 1.25rem}}
+@media (width<=560px){.steps{grid-template-columns:1fr}.steps li{display:grid;grid-template-columns:52px 1fr;column-gap:1rem}.steps li::before{grid-row:span 2}.steps h3{margin-top:.3rem}}
+
+.transparency{display:grid;grid-template-columns:1fr minmax(0,440px);gap:3.5rem;align-items:center;margin-top:clamp(3.5rem,7vw,5.5rem);padding-top:clamp(3.5rem,7vw,5.5rem);border-top:1px solid #ffffff1f}
+.transparency h2{font-size:clamp(2rem,4vw,3rem);margin-top:.8rem;color:#fff}
+.transparency p{margin-top:1rem;font-size:1.15rem;color:var(--on-night-2);max-width:34rem}
+.transparency .btn{margin-top:1.75rem}
+.receipt{position:relative;background:#fff;color:var(--ink);padding:1.75rem 1.75rem 1.5rem;border:3px solid var(--ink);box-shadow:12px 12px 0 var(--red);transform:rotate(-1.2deg)}
+.receipt-tag{position:absolute;top:-3px;right:-3px;background:var(--ink);color:#fff;font-family:var(--head);font-weight:600;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:.35rem .7rem}
+.receipt h3{font-size:1.5rem}
+.receipt .receipt-plate{font-family:var(--head);font-weight:600;letter-spacing:.08em;color:var(--muted);font-size:.95rem;margin-top:.15rem}
+.receipt ul{list-style:none;margin:1.1rem 0 0;padding:0}
+.receipt li{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;padding:.8rem 0;border-bottom:2px dashed var(--line)}
+.receipt li b{font-family:var(--head);font-weight:600;font-size:1.2rem;text-transform:uppercase;letter-spacing:.02em}
+.receipt li span{color:var(--muted);text-align:right;font-size:.98rem}
+.receipt li.total{border-bottom:0;padding-top:1rem}
+.receipt li.total b{font-size:1.5rem}
+.receipt li.total span{color:var(--ink);font-weight:600}
+@media (width<=900px){.transparency{grid-template-columns:1fr;gap:3rem}.receipt{transform:none;margin-right:12px}}
+
+/* arvostelut */
+.reviews{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:3rem;align-items:start}
+.score{background:var(--night);color:#fff;padding:2rem}
+.score b{display:block;font-family:var(--head);font-weight:700;font-size:6rem;line-height:.9}
+.score .stars{margin-top:.9rem}
+.score .stars svg{width:26px;height:26px}
+.score p{margin-top:.9rem;color:var(--on-night-2)}
+.score .link{margin-top:1.25rem;color:#fff}
+.score .link svg{color:var(--red)}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:0}
+.quote{margin:0;background:#fff;padding:1.6rem 1.5rem;border-top:5px solid var(--red);display:flex;flex-direction:column}
+.quote svg.q{width:30px;height:30px;color:var(--red)}
+.quote blockquote{margin:.9rem 0 0;font-size:1.08rem;line-height:1.55}
+.quote figcaption{margin-top:auto;padding-top:1.2rem;font-family:var(--head);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+@media (width<=1000px){.reviews{grid-template-columns:1fr}.quotes{grid-template-columns:1fr}}
+@media (width<=1000px) and (width>=640px){.score{display:grid;grid-template-columns:auto 1fr;column-gap:2rem;align-items:center}.score b{grid-row:span 3}}
+
+/* tarjouspyyntö */
+.request{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:3.5rem;align-items:start}
+.ways{list-style:none;margin:2rem 0 0;padding:0;display:grid;gap:.75rem}
+.ways a{display:flex;align-items:center;gap:1rem;padding:1.05rem 1.2rem;background:var(--paper);border-left:5px solid var(--ink);text-decoration:none;transition:border-color .15s,background .15s}
+.ways a:hover{border-color:var(--red);background:#efeae2}
+.ways .ic{display:grid;place-items:center;width:44px;height:44px;background:var(--ink);color:#fff;flex:none}
+.ways .ic svg{width:20px;height:20px}
+.ways b{display:block;font-family:var(--head);font-weight:600;font-size:1.05rem;text-transform:uppercase;letter-spacing:.05em}
+.ways span{display:block;color:var(--muted);font-size:.98rem;word-break:break-word}
+.form{background:var(--paper);padding:2rem;border-top:6px solid var(--red)}
+.form h3{font-size:1.6rem}
+.form .intro{margin-top:.5rem;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.field{display:flex;flex-direction:column;gap:.4rem;margin-top:1.1rem}
+.field label{font-weight:700;font-size:.98rem}
+.field label .opt{font-weight:400;color:var(--muted)}
+.field input,.field textarea{width:100%;font:inherit;font-size:1.05rem;color:var(--ink);background:#fff;border:2px solid #cfc8bd;border-radius:3px;padding:.75rem .85rem;min-height:52px;transition:border-color .15s}
+.field textarea{min-height:140px;resize:vertical;line-height:1.5}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px #2f6fdf55}
+.field input[aria-invalid=true],.field textarea[aria-invalid=true]{border-color:var(--red-ink)}
+.field .err{color:var(--red-ink);font-weight:600;font-size:.95rem}
+.field .err:empty{display:none}
+.plate.small{flex:none;height:52px;border-width:2px;box-shadow:none;border-color:#cfc8bd;border-radius:3px}
+.plate.small:focus-within{border-color:var(--ink);box-shadow:0 0 0 3px #2f6fdf55}
+.plate.small .plate-eu{width:32px;font-size:.66rem;padding-bottom:5px}
+.plate.small .plate-eu svg{width:16px;height:16px;margin-top:5px}
+.plate.small input{font-size:1.45rem;padding:0 .75rem}
+.field .plate input{border:0;border-radius:0;min-height:0;height:100%;background:transparent;box-shadow:none;font-family:var(--head);font-weight:600;letter-spacing:.08em}
+.hp{position:absolute;left:-5000px;width:1px;height:1px;overflow:hidden}
+.form-foot{margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center}
+.form-foot .btn{min-width:220px}
+.form-foot p{font-size:.92rem;color:var(--muted);flex:1 1 220px}
+.form-msg{margin-top:1.25rem;padding:1rem 1.1rem;border-left:5px solid var(--ok);background:#fff;font-weight:600}
+.form-msg.bad{border-color:var(--red-ink)}
+.form-msg[hidden]{display:none}
+@media (width<=960px){.request{grid-template-columns:1fr;gap:2.5rem}}
+@media (width<=560px){.grid2{grid-template-columns:1fr;gap:0}.form{padding:1.4rem}.form-foot .btn{width:100%}}
+
+/* sijainti */
+.visit{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:1.25rem}
+.box{background:#fff;border-top:5px solid var(--ink);padding:1.75rem}
+.box h3{display:flex;align-items:center;gap:.6rem;font-size:1.35rem}
+.box h3 svg{width:22px;height:22px;color:var(--red-ink)}
+.box address{font-style:normal;margin-top:1rem;font-size:1.1rem}
+.box .btn{margin-top:1.4rem}
+.hours{width:100%;border-collapse:collapse;margin-top:.9rem}
+.hours th,.hours td{padding:.62rem 0;border-bottom:1px solid var(--line);text-align:left;font-weight:400}
+.hours td{text-align:right;white-space:nowrap}
+.hours tr.is-today th,.hours tr.is-today td{font-weight:700}
+.hours tr.is-today th::after{content:" (tänään)";font-weight:400;color:var(--muted)}
+.box .small{margin-top:1rem;font-size:.97rem;color:var(--muted)}
+.map{position:relative;background:#d9d3c8;min-height:320px;display:grid;place-items:center;text-align:center;padding:1.5rem;overflow:hidden;border-top:5px solid var(--red)}
+.map::before{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,#0000 calc(50% - 7px),#fff9 calc(50% - 7px) calc(50% + 7px),#0000 0) 0 0/180px 100%,
+  linear-gradient(0deg,#0000 calc(50% - 5px),#fff8 calc(50% - 5px) calc(50% + 5px),#0000 0) 0 0/100% 130px,
+  linear-gradient(35deg,#0000 calc(50% - 9px),#fffa calc(50% - 9px) calc(50% + 9px),#0000 0);opacity:.9}
+.map > *{position:relative}
+.map .pin{width:44px;height:44px;color:var(--red-ink);margin:0 auto .6rem}
+.map p{max-width:20rem;margin:.75rem auto 0;font-size:.92rem;color:#3d3a34}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media (width<=1000px){.visit{grid-template-columns:1fr 1fr}.map{grid-column:1/-1}}
+@media (width<=640px){.visit{grid-template-columns:1fr}}
+
+/* ukk */
+.faq{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.6fr);gap:3rem;align-items:start}
+.faq-list{border-top:3px solid var(--ink)}
+.faq details{border-bottom:1px solid #cfc8bd}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1.25rem;padding:1.25rem 0;font-family:var(--head);font-weight:600;font-size:1.25rem;text-transform:uppercase;letter-spacing:.02em;line-height:1.25}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:32px;height:32px;background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center/16px no-repeat;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg);background-color:var(--red-ink)}
+.faq summary:hover{color:var(--red-ink)}
+.faq details p{padding:0 3rem 1.4rem 0;color:#46433d;font-size:1.08rem}
+@media (width<=900px){.faq{grid-template-columns:1fr;gap:1.5rem}.faq summary{font-size:1.1rem}.faq details p{padding-right:0}}
+
+/* alatunniste */
+.foot{background:var(--ink);color:var(--on-night-2);padding:4rem 0 calc(2rem + env(safe-area-inset-bottom))}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2.5rem}
+.foot .brand{color:#fff}
+.foot h2{font-size:1rem;letter-spacing:.14em;color:#fff}
+.foot p,.foot address{font-style:normal;margin-top:.9rem;line-height:1.7}
+.foot a{color:#fff}
+.foot table{width:100%;max-width:280px;border-collapse:collapse;margin-top:.7rem}
+.foot th,.foot td{padding:.3rem 0;font-weight:400;text-align:left}
+.foot td{text-align:right}
+.foot-bottom{margin-top:3rem;padding-top:1.5rem;border-top:1px solid #ffffff1f;display:flex;flex-wrap:wrap;gap:.75rem 2rem;justify-content:space-between;font-size:.92rem}
+@media (width<=860px){.foot-grid{grid-template-columns:1fr 1fr}.foot-grid > :first-child{grid-column:1/-1}}
+@media (width<=520px){.foot-grid{grid-template-columns:1fr}}
+
+/* mobiilin toimintopalkki */
+.mbar{display:none}
+@media (width<=760px){
+  .mbar{display:grid;grid-template-columns:1fr 1.35fr;gap:.6rem;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:.6rem .75rem calc(.6rem + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -10px 30px -12px #0004;transform:translateY(110%);transition:transform .25s ease,visibility 0s .25s;visibility:hidden}
+  .mbar.show{transform:none;visibility:visible;transition:transform .25s ease}
+  .mbar .btn{min-height:50px;font-size:1rem;padding:.6rem .8rem}
+  body{padding-bottom:0}
+  .foot{padding-bottom:calc(6rem + env(safe-area-inset-bottom))}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#sisalto">Siirry sisältöön</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+  <symbol id="i-form" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path fill="currentColor" d="M10 7H6a3 3 0 0 0-3 3v4h4v4l3-4zm11 0h-4a3 3 0 0 0-3 3v4h4v4l3-4z"/></symbol>
+  <symbol id="i-eu" viewBox="0 0 24 24"><g fill="#ffd200"><circle cx="12" cy="4" r="1.3"/><circle cx="16" cy="5.1" r="1.3"/><circle cx="18.9" cy="8" r="1.3"/><circle cx="20" cy="12" r="1.3"/><circle cx="18.9" cy="16" r="1.3"/><circle cx="16" cy="18.9" r="1.3"/><circle cx="12" cy="20" r="1.3"/><circle cx="8" cy="18.9" r="1.3"/><circle cx="5.1" cy="16" r="1.3"/><circle cx="4" cy="12" r="1.3"/><circle cx="5.1" cy="8" r="1.3"/><circle cx="8" cy="5.1" r="1.3"/></g></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Helsinki Autohuolto, etusivu"><span class="brand-mark" aria-hidden="true"></span>Helsinki Autohuolto</a>
+    <nav class="nav" id="nav" aria-label="Päävalikko">
+      <a href="#hinnat">Hinnat</a>
+      <a href="#palvelut">Palvelut</a>
+      <a href="#nain-toimimme">Näin toimimme</a>
+      <a href="#arvostelut">Arvostelut</a>
+      <a href="#yhteystiedot">Yhteystiedot</a>
+    </nav>
+    <div class="top-right">
+      <a class="top-phone" href="tel:+358406617027" aria-label="Soita 040 661 7027"><svg aria-hidden="true"><use href="#i-phone"/></svg><span>040 661 7027</span></a>
+      <a class="btn" href="#tarjous">Pyydä tarjous</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true"><use href="#i-menu"/></svg><span>Valikko</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="sisalto">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Autokorjaamo · Konala, Helsinki</p>
+      <h1 id="hero-title"><span>Autohuolto ja&nbsp;<span class="nw">-korjaus</span> Konalassa.</span> <span class="mark-line"><span class="mark">Näet, mistä maksat.</span></span></h1>
+      <p class="lead">Todennäköisesti laadukkain autohuolto ja&nbsp;<span class="nw">-korjaus</span> Helsingissä. <strong>Kaikki automerkit, työ ja osat eriteltynä tarjouksessa ja 12&nbsp;kuukauden takuu töille ja osille.</strong></p>
+      <form class="plate-form" data-plate-form action="#tarjous">
+        <label class="sr-only" for="hero-plate">Auton rekisterinumero</label>
+        <div class="plate">
+          <span class="plate-eu" aria-hidden="true"><svg><use href="#i-eu"/></svg>FIN</span>
+          <input id="hero-plate" name="rekisteri" type="text" placeholder="ABC-123" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="10" enterkeyhint="go">
+        </div>
+        <button class="btn" type="submit">Pyydä tarjous <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </form>
+      <div class="hero-alt">
+        <a href="tel:+358406617027"><svg aria-hidden="true"><use href="#i-phone"/></svg>Soita 040 661 7027</a>
+        <span class="rating-inline"><span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><span class="star-part"><svg><use href="#i-star"/></svg><span><svg><use href="#i-star"/></svg></span></span></span><span>4,7/5 · 369 asiakkaan arvio</span></span>
+      </div>
+    </div>
+
+    <div class="today">
+      <h2 id="today-title">Korjaamo tänään</h2>
+      <p class="today-status" data-status><span class="dot" aria-hidden="true"></span><span data-status-text>Ma–to 9–14, pe 9–12</span></p>
+      <dl>
+        <div><dt>Osoite</dt><dd>Päiväläisentie 2, 00390 Helsinki<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=P%C3%A4iv%C3%A4l%C3%A4isentie%202%2C%2000390%20Helsinki" target="_blank" rel="noopener">Reittiohjeet<span class="sr-only"> (avautuu uuteen välilehteen)</span></a></dd></div>
+        <div><dt>Puhelin</dt><dd><a href="tel:+358406617027">040 661 7027</a></dd></div>
+        <div><dt>Sähköposti</dt><dd><a href="mailto:asiakaspalvelu@helsinkiautohuolto.fi">asiakaspalvelu@helsinkiautohuolto.fi</a></dd></div>
+      </dl>
+      <p class="note"><strong>Pikahuolto:</strong> yksi kolmesta nosturista on aina vapaana kiireellisiä töitä varten.</p>
+    </div>
+  </div>
+</section>
+
+<section class="facts" aria-label="Lyhyesti">
+  <div class="wrap">
+    <ul>
+      <li><b>12 kk</b><span>takuu töille ja osille</span></li>
+      <li><b>Yli 20 v</b><span>mekaanikkojen kokemus</span></li>
+      <li><b>Yli 300</b><span>huollettua autoa vuodessa</span></li>
+      <li><b>Kaikki</b><span>automerkit</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="hinnat" aria-labelledby="hinnat-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Hinnat</p>
+      <h2 id="hinnat-title">Hinnat näkyvissä</h2>
+      <p>Huolto- ja korjaushintoja on vaikea kirjoittaa kiveen, koska osien hinnat vaihtelevat paljon automerkin ja -mallin mukaan. Yhdestä voit kuitenkin olla varma: emme veloita ajasta, joka kuluu kahvinjuontiin tai muuhun ylimääräiseen. Tästä olemme tarkkoja.</p>
+    </div>
+    <ul class="prices">
+      <li class="price"><h3>Öljynvaihto</h3><p class="amount"><small>alk.</small>40<span class="eur">€</span></p></li>
+      <li class="price"><h3>Renkaiden vaihto</h3><p class="amount">40<span class="eur">€</span></p></li>
+      <li class="price"><h3>Vika&shy;koodien luku</h3><p class="amount">40<span class="eur">€</span></p></li>
+      <li class="price"><h3>Jarru&shy;nesteen vaihto</h3><p class="amount">100<span class="eur">€</span></p></li>
+      <li class="price"><h3>Jäähdytys&shy;nesteen vaihto</h3><p class="amount">100<span class="eur">€</span></p></li>
+      <li class="price"><h3>Jako&shy;hihnan vaihto</h3><p class="amount"><small>alk.</small>250<span class="eur">€</span></p></li>
+      <li class="price quote"><h3>Määräaikais&shy;huolto</h3><a class="link" href="#tarjous" data-topic="Määräaikaishuolto">Pyydä tarjous <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li class="price quote"><h3>Ilmastointi&shy;huolto</h3><a class="link" href="#tarjous" data-topic="Ilmastointihuolto">Pyydä tarjous <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li class="price quote"><h3>Opetus&shy;polkimen asennus</h3><a class="link" href="#tarjous" data-topic="Opetuspolkimen asennus">Pyydä tarjous <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+    </ul>
+    <div class="price-notes">
+      <p>Lopullinen hinta riippuu automallista ja osista. Saat aina tarjouksen, jossa työ ja osat on eritelty, ennen kuin työhön ryhdytään.</p>
+      <a class="btn" href="#tarjous">Pyydä tarjous <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="section white" id="palvelut" aria-labelledby="palvelut-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Palvelut</p>
+      <h2 id="palvelut-title">Huollot, korjaukset ja pikahuolto</h2>
+      <p>Hyvää jälkeä edulliseen hintaan. Ammattitaitoiset automekaanikkomme huoltavat ja korjaavat kaikki automerkit.</p>
+    </div>
+    <div class="services">
+      <article class="service">
+        <p class="tag">Määräaikaishuolto</p>
+        <h3>Autohuollot</h3>
+        <p>Autojen huollot ovat meille yhtä arkipäivää kuin se, että aurinko nousee aamulla. Vahva kokemus ja taito takaavat, että autosi huolto on laadukas. Laadun lisäksi saat huollon meiltä todennäköisesti edullisemmin.</p>
+        <p>Mekaanikkotiimimme hoitaa yli 300 autoa vuodessa. Hyvin neuvotellut ostohinnat laadukkaisiin varaosiin ja hyvin organisoidut työprosessit takaavat sinulle edullisen hinnan ja laadukkaan tuloksen.</p>
+        <p>Jos suunnittelet autohuoltoa, pyydä tarjous ennen kuin päätät, missä autosi huollatat.</p>
+        <span class="spacer"></span>
+        <a class="btn btn-dark" href="#tarjous" data-topic="Määräaikaishuolto">Pyydä tarjous huollosta <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="service">
+        <p class="tag">Viat ja vauriot</p>
+        <h3>Autokorjaukset</h3>
+        <p>Hyväkään huolto ei aina riitä pitämään autoa kunnossa. Joskus autot rikkoutuvat, ja syynä voi olla kolari tai tekninen vika. Silloin korjaus on tehtävä nopeasti.</p>
+        <p>Meillä on useita nostureita, joten voimme työstää useaa autoa samaan aikaan. Se tehostaa työtä ja tuo säästöä sinulle. Emme laskuta kahvinjuonnista, vaan ainoastaan todellisesta työstä, joka kohdistuu autosi korjaukseen.</p>
+        <p>Korjaustakuu varmistaa, että voit huoletta nauttia elämästä, kun allasi pörisee hyvin huollettu auto.</p>
+        <span class="spacer"></span>
+        <a class="btn btn-dark" href="#tarjous" data-topic="Korjaus">Pyydä tarjous korjauksesta <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="service hl">
+        <p class="tag">Kun on kiire</p>
+        <h3>Auton pikahuolto</h3>
+        <p>Korjaamolla on kolme nosturia, ja yhtä niistä pidämme aina vapaana yllättäviä ja kiireellisiä töitä varten. Siksi auton huolto tai korjaus onnistuu meillä usein pikaisestikin.</p>
+        <p>Aikataulu riippuu siitä, mitä huoltoa tai korjausta auto vaatii, sillä eri mekaanikot ovat erikoistuneet eri töihin. Myös osien saatavuus vaikuttaa siihen, kuinka nopeasti auto saadaan kuntoon.</p>
+        <span class="spacer"></span>
+        <a class="btn" href="tel:+358406617027"><svg aria-hidden="true"><use href="#i-phone"/></svg>Soita 040 661 7027</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section dark" id="nain-toimimme" aria-labelledby="steps-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Näin toimimme</p>
+      <h2 id="steps-title" style="color:#fff">Näin homma etenee</h2>
+    </div>
+    <ol class="steps">
+      <li><h3>Lähetä rekisterinumero</h3><p>Soita, lähetä sähköpostia tai täytä lomake. Kerro, mitä autolle pitäisi tehdä.</p></li>
+      <li><h3>Saat eritellyn tarjouksen</h3><p>Saat tarjouksen nopeasti. Työ ja osat ovat siinä omilla riveillään.</p></li>
+      <li><h3>Sovitaan aika</h3><p>Kiireellisille töille pidämme yhden nosturin aina vapaana.</p></li>
+      <li><h3>Työ tehdään takuulla</h3><p>12 kuukauden takuu sekä töille että osille.</p></li>
+    </ol>
+
+    <div class="transparency">
+      <div>
+        <p class="eyebrow">Tarjous</p>
+        <h2>Näet, mistä maksat</h2>
+        <p>Tarjouksessa työn ja osien osuus on eritelty. Näet selkeästi, mitä mikäkin maksaa, ja tiedät, mistä summa muodostuu, ennen kuin mitään tehdään.</p>
+        <a class="btn btn-light" href="#tarjous">Pyydä tarjous <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="receipt" role="img" aria-label="Malli tarjouksen rakenteesta: työ, osat ja yhteensä omilla riveillään">
+        <span class="receipt-tag" aria-hidden="true">Malli</span>
+        <h3 aria-hidden="true">Tarjous</h3>
+        <p class="receipt-plate" aria-hidden="true">Rekisterinumero ABC-123</p>
+        <ul aria-hidden="true">
+          <li><b>Työ</b><span>oma rivi, oma hinta</span></li>
+          <li><b>Osat</b><span>jokainen osa eriteltynä</span></li>
+          <li class="total"><b>Yhteensä</b><span>tiedossa ennen töitä</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="arvostelut" aria-labelledby="arvostelut-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Arvostelut</p>
+      <h2 id="arvostelut-title">Asiakkaat sanovat</h2>
+    </div>
+    <div class="reviews">
+      <div class="score">
+        <b>4,7</b>
+        <span class="stars" role="img" aria-label="4,7 tähteä viidestä"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><span class="star-part" aria-hidden="true"><svg><use href="#i-star"/></svg><span><svg><use href="#i-star"/></svg></span></span></span>
+        <p>369 asiakasta on arvioinut palvelumme. Keskiarvo on 4,7 tähteä viidestä.</p>
+        <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Helsinki%20Autohuolto%20P%C3%A4iv%C3%A4l%C3%A4isentie%202%20Helsinki" target="_blank" rel="noopener">Arvostelut Googlessa <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (avautuu uuteen välilehteen)</span></a>
+      </div>
+      <div class="quotes">
+        <figure class="quote"><svg class="q" aria-hidden="true"><use href="#i-quote"/></svg><blockquote>Ensimmäistä kertaa tuli olo, että asiakkaasta välitetään. Korjaamo kertoi WhatsApp-videoiden kautta selkeästi korjaustarpeet, ja hinnoittelu oli reilu.</blockquote><figcaption>Paula</figcaption></figure>
+        <figure class="quote"><svg class="q" aria-hidden="true"><use href="#i-quote"/></svg><blockquote>Aina tänne, koska työn laatu on hyvää ja hinnat alle puolet merkkikorjaamojen hinnoista (samoilla osilla!).</blockquote><figcaption>Jukka</figcaption></figure>
+        <figure class="quote"><svg class="q" aria-hidden="true"><use href="#i-quote"/></svg><blockquote>Kilpailutin jakopään vaihdon. Helsinki Autohuolto oli edullisin, ja palvelu pelasi erittäin hyvin.</blockquote><figcaption>Ari</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section white" id="tarjous" aria-labelledby="tarjous-title">
+  <div class="wrap request">
+    <div>
+      <div class="section-head" style="margin-bottom:0">
+        <p class="eyebrow">Tarjouspyyntö</p>
+        <h2 id="tarjous-title">Kolme helppoa tapaa pyytää tarjous</h2>
+        <p>Saat tarjouksen nopeasti. Tarjouksessa on eriteltynä työn ja osien osuus, joten näet selkeästi, mitä mikäkin maksaa.</p>
+      </div>
+      <ul class="ways">
+        <li><a href="tel:+358406617027"><span class="ic"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><span><b>Soita</b><span>040 661 7027</span></span></a></li>
+        <li><a href="#tarjouslomake"><span class="ic"><svg aria-hidden="true"><use href="#i-form"/></svg></span><span><b>Täytä lomake</b><span>Saat tarjouksen sähköpostitse</span></span></a></li>
+        <li><a href="mailto:asiakaspalvelu@helsinkiautohuolto.fi?subject=Tarjouspyynt%C3%B6"><span class="ic"><svg aria-hidden="true"><use href="#i-mail"/></svg></span><span><b>Sähköposti</b><span>asiakaspalvelu@helsinkiautohuolto.fi</span></span></a></li>
+      </ul>
+    </div>
+
+    <form class="form" id="tarjouslomake" novalidate data-request-form>
+      <h3>Tarjouspyyntö</h3>
+      <p class="intro">Kerro, mikä auton ongelma on tai mitä autoon pitäisi tehdä, niin teemme sinulle tarjouksen.</p>
+      <div class="grid2">
+        <div class="field">
+          <label for="f-plate">Rekisterinumero</label>
+          <div class="plate small">
+            <span class="plate-eu" aria-hidden="true"><svg><use href="#i-eu"/></svg>FIN</span>
+            <input id="f-plate" name="rekisterinumero" type="text" placeholder="ABC-123" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="10" required aria-describedby="e-plate">
+          </div>
+          <span class="err" id="e-plate" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="f-name">Nimi</label>
+          <input id="f-name" name="nimi" type="text" autocomplete="name" required aria-describedby="e-name">
+          <span class="err" id="e-name" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="f-phone">Puhelinnumero</label>
+          <input id="f-phone" name="puhelin" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="e-phone">
+          <span class="err" id="e-phone" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="f-email">Sähköposti</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email">
+          <span class="err" id="e-email" aria-live="polite"></span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-msg">Mitä autolle pitäisi tehdä?</label>
+        <textarea id="f-msg" name="viesti" required aria-describedby="e-msg" placeholder="Esim. määräaikaishuolto, jarrut vinkuvat tai vikavalo palaa"></textarea>
+        <span class="err" id="e-msg" aria-live="polite"></span>
+      </div>
+      <div class="hp" aria-hidden="true"><label for="f-gotcha">Jätä tyhjäksi</label><input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+      <div class="form-foot">
+        <button class="btn" type="submit">Lähetä tarjouspyyntö <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <p>Käytämme tietoja vain tarjouksen tekemiseen. <a href="tietosuoja.html">Tietosuojaseloste</a></p>
+      </div>
+      <p class="form-msg" role="status" hidden></p>
+    </form>
+  </div>
+</section>
+
+<section class="section" id="yhteystiedot" aria-labelledby="yht-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Konala, Helsinki</p>
+      <h2 id="yht-title">Sijainti ja aukioloajat</h2>
+    </div>
+    <div class="visit">
+      <div class="box">
+        <h3><svg aria-hidden="true"><use href="#i-pin"/></svg>Osoite</h3>
+        <address>Helsinki Autohuolto<br>Päiväläisentie 2<br>00390 Helsinki (Konala)</address>
+        <p class="small"><a href="tel:+358406617027">040 661 7027</a><br><a href="mailto:asiakaspalvelu@helsinkiautohuolto.fi">asiakaspalvelu@helsinkiautohuolto.fi</a></p>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=P%C3%A4iv%C3%A4l%C3%A4isentie%202%2C%2000390%20Helsinki" target="_blank" rel="noopener">Reittiohjeet <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (avautuu uuteen välilehteen)</span></a>
+      </div>
+      <div class="box">
+        <h3><svg aria-hidden="true"><use href="#i-clock"/></svg>Aukioloajat</h3>
+        <table class="hours" data-hours>
+          <caption class="sr-only">Aukioloajat</caption>
+          <tbody>
+            <tr data-days="1 2 3 4"><th scope="row">Ma–to</th><td>9–14</td></tr>
+            <tr data-days="5"><th scope="row">Pe</th><td>9–12</td></tr>
+            <tr data-days="6 0"><th scope="row">La–su</th><td>Sopimuksen mukaan</td></tr>
+          </tbody>
+        </table>
+        <p class="small">Korjaamolla on usein joku paikalla aiemmin tai myöhemmin. Jos tuot tai haet autosi aukioloaikojen ulkopuolella, ota yhteyttä ennen kuin tulet.</p>
+      </div>
+      <div class="map" data-map>
+        <div>
+          <svg class="pin" aria-hidden="true"><use href="#i-pin"/></svg>
+          <button class="btn btn-dark" type="button" data-map-load>Näytä kartta</button>
+          <p>Kartta ladataan Google Mapsista vasta, kun painat painiketta.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section white" id="ukk" aria-labelledby="ukk-title">
+  <div class="wrap faq">
+    <div class="section-head">
+      <p class="eyebrow">UKK</p>
+      <h2 id="ukk-title">Usein kysyttyä</h2>
+    </div>
+    <div class="faq-list">
+      <details><summary>Mitä tarjouksessa näkyy?</summary><p>Työn ja osien osuus omilla riveillään. Näet selkeästi, mitä mikäkin maksaa, ja tiedät kokonaishinnan ennen kuin työhön ryhdytään.</p></details>
+      <details><summary>Millainen takuu töillä on?</summary><p>Annamme 12 kuukauden takuun sekä töille että osille.</p></details>
+      <details><summary>Mitä automerkkejä huollatte?</summary><p>Huollamme ja korjaamme kaikki automerkit. Mekaanikoillamme on kokemusta yli 20 vuoden ajalta.</p></details>
+      <details><summary>Saanko auton huoltoon nopeasti?</summary><p>Usein kyllä. Pidämme yhden kolmesta nosturista aina vapaana kiireellisiä töitä varten. Aikatauluun vaikuttavat työn laatu ja osien saatavuus, joten soita 040 661 7027, niin kerromme heti.</p></details>
+      <details><summary>Miten hinta muodostuu?</summary><p>Laskutamme vain todellisesta työstä, joka kohdistuu autoosi, emme kahvitauoista. Osien hinnat vaihtelevat automerkin ja -mallin mukaan, ja hyvin neuvotellut ostohinnat pitävät ne edullisina.</p></details>
+      <details><summary>Voinko tuoda tai hakea auton aukioloaikojen ulkopuolella?</summary><p>Usein voit, sillä korjaamolla on usein joku paikalla aiemmin tai myöhemmin. Ota kuitenkin yhteyttä ennen kuin tulet.</p></details>
+      <details><summary>Asennatteko autoon opetuspolkimen?</summary><p>Kyllä. Pyydä tarjous lomakkeella, sähköpostilla tai soittamalla.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#"><span class="brand-mark" aria-hidden="true"></span>Helsinki Autohuolto</a>
+        <p>Todennäköisesti laadukkain autohuolto ja&nbsp;<span class="nw">-korjaus</span> Helsingissä. Hyvää jälkeä edulliseen hintaan.</p>
+      </div>
+      <div>
+        <h2>Yhteystiedot</h2>
+        <address>
+          <a href="tel:+358406617027">040 661 7027</a><br>
+          <a href="mailto:asiakaspalvelu@helsinkiautohuolto.fi">asiakaspalvelu@helsinkiautohuolto.fi</a><br>
+          Päiväläisentie 2, 00390 Helsinki
+        </address>
+      </div>
+      <div>
+        <h2>Aukioloajat</h2>
+        <table>
+          <tr><th scope="row">Ma–to</th><td>9–14</td></tr>
+          <tr><th scope="row">Pe</th><td>9–12</td></tr>
+          <tr><th scope="row">La–su</th><td>Sopimuksen mukaan</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> Helsinki Autokorjaus Päiväläisentie Oy · Y-tunnus 3186182-3</span>
+      <a href="tietosuoja.html">Tietosuojaseloste</a>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar" aria-hidden="true" inert>
+  <a class="btn btn-ghost" href="tel:+358406617027"><svg aria-hidden="true"><use href="#i-phone"/></svg>Soita</a>
+  <a class="btn" href="#tarjous">Pyydä tarjous</a>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* Lomakkeen vastaanottaja. Kun Formspree-tunnus on olemassa, kirjoita osoite tähän,
+     esim. "https://formspree.io/f/abcdwxyz". Tyhjänä lomake avaa sähköpostiohjelman valmiilla viestillä. */
+  var FORM_ENDPOINT = "";
+  var EMAIL = "asiakaspalvelu@helsinkiautohuolto.fi";
+
+  /* ---------- aukioloajat ja tila (Suomen aika) ---------- */
+  var HOURS = { 1: [9, 14], 2: [9, 14], 3: [9, 14], 4: [9, 14], 5: [9, 12] };
+  var DAY_NAMES = ["sunnuntaina", "maanantaina", "tiistaina", "keskiviikkona", "torstaina", "perjantaina", "lauantaina"];
+
+  function helsinkiNow() {
+    var parts = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Helsinki", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(new Date());
+    var p = {}; parts.forEach(function (x) { p[x.type] = x.value; });
+    var d = new Date(Date.UTC(+p.year, +p.month - 1, +p.day));
+    return { date: d, dow: d.getUTCDay(), mins: (+p.hour) * 60 + (+p.minute) };
+  }
+  function easter(y) {
+    var a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3),
+        h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451),
+        month = Math.floor((h + l - 7 * m + 114) / 31), day = ((h + l - 7 * m + 114) % 31) + 1;
+    return Date.UTC(y, month - 1, day);
+  }
+  function isHoliday(d) {
+    var y = d.getUTCFullYear(), md = (d.getUTCMonth() + 1) + "-" + d.getUTCDate(), t = d.getTime(), DAY = 864e5, e = easter(y);
+    if (["1-1", "1-6", "5-1", "12-6", "12-24", "12-25", "12-26"].indexOf(md) > -1) return true;
+    if (t === e - 2 * DAY || t === e + DAY || t === e + 39 * DAY) return true;               // pitkäperjantai, 2. pääsiäispäivä, helatorstai
+    if (d.getUTCMonth() === 5 && d.getUTCDate() >= 19 && d.getUTCDate() <= 25 && d.getUTCDay() === 5) return true; // juhannusaatto
+    return false;
+  }
+  function openRange(d) { return isHoliday(d) ? null : (HOURS[d.getUTCDay()] || null); }
+  function nextOpening(now) {
+    for (var i = 1; i <= 10; i++) {
+      var d = new Date(now.date.getTime() + i * 864e5), r = openRange(d);
+      if (r) return (i === 1 ? "huomenna" : DAY_NAMES[d.getUTCDay()]) + " klo " + r[0];
+    }
+    return "";
+  }
+  function status() {
+    var now = helsinkiNow(), r = openRange(now.date);
+    if (r && now.mins >= r[0] * 60 && now.mins < r[1] * 60) return { open: true, text: "Avoinna nyt · suljemme klo " + r[1] };
+    if (r && now.mins < r[0] * 60) return { open: false, text: "Suljettu · avaamme tänään klo " + r[0] };
+    var n = nextOpening(now);
+    return { open: false, text: (isHoliday(now.date) ? "Suljettu tänään (pyhäpäivä)" : "Suljettu nyt") + (n ? " · avaamme " + n : "") };
+  }
+  function paintStatus() {
+    var s = status(), now = helsinkiNow();
+    document.querySelectorAll("[data-status]").forEach(function (el) {
+      el.classList.toggle("is-open", s.open);
+      el.querySelector("[data-status-text]").textContent = s.text;
+    });
+    document.querySelectorAll("[data-hours] tr").forEach(function (tr) {
+      tr.classList.toggle("is-today", tr.getAttribute("data-days").split(" ").indexOf(String(now.dow)) > -1);
+    });
+  }
+  paintStatus();
+  setInterval(paintStatus, 60000);
+
+  var y = document.querySelector("[data-year]");
+  if (y) y.textContent = String(new Date().getFullYear());
+
+  /* ---------- valikko ---------- */
+  var menuBtn = document.querySelector(".menu-btn"), nav = document.getElementById("nav");
+  function setMenu(open) {
+    nav.classList.toggle("open", open);
+    menuBtn.setAttribute("aria-expanded", String(open));
+    menuBtn.querySelector("span").textContent = open ? "Sulje" : "Valikko";
+    menuBtn.querySelector("use").setAttribute("href", open ? "#i-close" : "#i-menu");
+  }
+  menuBtn.addEventListener("click", function () { setMenu(!nav.classList.contains("open")); });
+  nav.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && nav.classList.contains("open")) { setMenu(false); menuBtn.focus(); } });
+  document.addEventListener("click", function (e) { if (nav.classList.contains("open") && !e.target.closest(".top")) setMenu(false); });
+
+  /* ---------- rekisterinumero ---------- */
+  function normPlate(v) {
+    v = v.toUpperCase().replace(/\s+/g, "");
+    var m = v.match(/^([A-ZÅÄÖ]{1,3})(\d{1,3})$/);
+    return m ? m[1] + "-" + m[2] : v;
+  }
+  var form = document.querySelector("[data-request-form]");
+  var fPlate = document.getElementById("f-plate"), fName = document.getElementById("f-name"), fMsg = document.getElementById("f-msg");
+  [document.getElementById("hero-plate"), fPlate].forEach(function (el) {
+    el.addEventListener("blur", function () { el.value = normPlate(el.value); });
+  });
+
+  function goToForm(focusEl) {
+    document.getElementById("tarjous").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    setTimeout(function () { focusEl.focus({ preventScroll: true }); }, 450);
+  }
+  document.querySelector("[data-plate-form]").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var v = normPlate(document.getElementById("hero-plate").value);
+    if (v) fPlate.value = v;
+    goToForm(v ? fName : fPlate);
+  });
+  document.querySelectorAll("[data-topic]").forEach(function (a) {
+    a.addEventListener("click", function () {
+      var t = a.getAttribute("data-topic");
+      if (!fMsg.value.trim()) fMsg.value = t + ": ";
+    });
+  });
+
+  /* ---------- tarjouslomake ---------- */
+  var msgBox = form.querySelector(".form-msg");
+  var checks = [
+    [fPlate, "e-plate", function (v) { return v ? "" : "Kirjoita auton rekisterinumero."; }],
+    [fName, "e-name", function (v) { return v ? "" : "Kirjoita nimesi."; }],
+    [document.getElementById("f-phone"), "e-phone", function (v) { return v.replace(/\D/g, "").length >= 6 ? "" : "Kirjoita puhelinnumero, niin voimme soittaa tarvittaessa."; }],
+    [document.getElementById("f-email"), "e-email", function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) ? "" : "Kirjoita sähköpostiosoite muodossa nimi@esimerkki.fi."; }],
+    [fMsg, "e-msg", function (v) { return v.replace(/^[^:]*:\s*$/, "") ? "" : "Kerro lyhyesti, mitä autolle pitäisi tehdä."; }]
+  ];
+  function validate(one) {
+    var firstBad = null;
+    checks.forEach(function (c) {
+      if (one && c[0] !== one) return;
+      var err = c[2](c[0].value.trim());
+      c[0].setAttribute("aria-invalid", err ? "true" : "false");
+      document.getElementById(c[1]).textContent = err;
+      if (err && !firstBad) firstBad = c[0];
+    });
+    return firstBad;
+  }
+  checks.forEach(function (c) {
+    c[0].addEventListener("blur", function () { if (c[0].value.trim() || c[0].getAttribute("aria-invalid")) validate(c[0]); });
+    c[0].addEventListener("input", function () { if (c[0].getAttribute("aria-invalid") === "true") validate(c[0]); });
+  });
+  function show(text, bad) { msgBox.textContent = text; msgBox.classList.toggle("bad", !!bad); msgBox.hidden = false; }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    fPlate.value = normPlate(fPlate.value);
+    var bad = validate();
+    if (bad) { bad.focus(); return; }
+    if (form._gotcha && form._gotcha.value) return;
+    var d = new FormData(form);
+    var btn = form.querySelector("button[type=submit]");
+    if (FORM_ENDPOINT) {
+      btn.disabled = true;
+      d.append("_subject", "Tarjouspyyntö " + d.get("rekisterinumero"));
+      fetch(FORM_ENDPOINT, { method: "POST", body: d, headers: { Accept: "application/json" } })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); show("Kiitos! Tarjouspyyntösi on lähetetty. Vastaamme mahdollisimman pian."); })
+        .catch(function () { show("Lähetys ei onnistunut. Soita 040 661 7027 tai lähetä sähköpostia osoitteeseen " + EMAIL + ".", true); })
+        .then(function () { btn.disabled = false; });
+      return;
+    }
+    var body = "Rekisterinumero: " + d.get("rekisterinumero") + "\nNimi: " + d.get("nimi") + "\nPuhelin: " + d.get("puhelin") + "\nSähköposti: " + d.get("email") + "\n\n" + d.get("viesti");
+    window.location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Tarjouspyyntö " + d.get("rekisterinumero")) + "&body=" + encodeURIComponent(body);
+    show("Sähköpostiohjelmasi avautui valmiilla viestillä. Lähetä viesti sieltä. Jos mitään ei avautunut, soita 040 661 7027.");
+  });
+
+  /* ---------- kartta vasta pyynnöstä ---------- */
+  var mapBtn = document.querySelector("[data-map-load]");
+  mapBtn.addEventListener("click", function () {
+    var f = document.createElement("iframe");
+    f.title = "Kartta: Päiväläisentie 2, 00390 Helsinki";
+    f.loading = "lazy";
+    f.referrerPolicy = "no-referrer-when-downgrade";
+    f.src = "https://www.google.com/maps?q=" + encodeURIComponent("Päiväläisentie 2, 00390 Helsinki") + "&z=15&output=embed";
+    var box = document.querySelector("[data-map]");
+    box.innerHTML = "";
+    box.appendChild(f);
+  });
+
+  /* ---------- mobiilin toimintopalkki ---------- */
+  var bar = document.querySelector(".mbar");
+  if ("IntersectionObserver" in window) {
+    var seen = { hero: true, req: false, foot: false };
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { seen[en.target.getAttribute("data-k")] = en.isIntersecting; });
+      var on = !seen.hero && !seen.req && !seen.foot;
+      bar.classList.toggle("show", on);
+      bar.setAttribute("aria-hidden", String(!on));
+      if (on) bar.removeAttribute("inert"); else bar.setAttribute("inert", "");
+    });
+    var hp = document.querySelector(".plate-form"); hp.setAttribute("data-k", "hero"); io.observe(hp);
+    var rq = document.getElementById("tarjouslomake"); rq.setAttribute("data-k", "req"); io.observe(rq);
+    var ft = document.querySelector(".foot"); ft.setAttribute("data-k", "foot"); io.observe(ft);
+  }
+})();
+</script>
+</body>
+</html>

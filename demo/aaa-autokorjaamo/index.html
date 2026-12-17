@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AAA Autokorjaamo – autokorjaamo Tattarisuolla, Helsinki</title>
+<meta name="description" content="Autokorjaamo Helsingin Tattarisuolla, Jäähdytintie 8. Huollot, katsastushuollot, renkaanvaihdot, pakoputken pikakorjaukset sekä kori- ja ruostekorjaukset. Auki ma–pe 9–18. Puhelin ja WhatsApp 040 573 5202.">
+<meta name="theme-color" content="#141414">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141414'/%3E%3Cpath d='M6 25 13 7h6l7 18h-5l-1.4-4h-7.2L11 25zm7.8-8h4.4L16 11z' fill='%23f2492a'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoRepair","name":"AAA Autokorjaamo","telephone":"+358405735202","url":"https://www.aaaautokorjaamo.com/",
+"address":{"@type":"PostalAddress","streetAddress":"Jäähdytintie 8","postalCode":"00770","addressLocality":"Helsinki","addressCountry":"FI"},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"}]}
+</script>
+<style>
+@font-face{font-family:"Archivo";src:url(fonts/archivo.woff2) format("woff2");font-weight:400 900;font-stretch:62% 125%;font-display:swap}
+:root{--o:#f2492a;--o-ink:#c2300f;--ink:#141414;--ink-2:#232323;--soft:#f4f2ef;--line:#e3dfda;--mut:#5f5a55;--on:#f5f3f0;--on-2:#bdb7b0;--ok:#3ccf7a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font-family:"Archivo",system-ui,sans-serif;font-stretch:100%;font-size:1.08rem;line-height:1.6;color:var(--ink);background:#fff}
+h1,h2,h3{margin:0;font-weight:850;line-height:1;letter-spacing:-.01em;font-stretch:118%;text-transform:uppercase}
+p{margin:0}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 3rem);margin-inline:auto}
+@media (width<=600px){.wrap{width:calc(100% - 2rem)}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--o);outline-offset:3px}
+svg{width:20px;height:20px;flex:none}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:56px;padding:.8rem 1.5rem;font:inherit;font-weight:800;font-stretch:110%;font-size:1.02rem;text-transform:uppercase;letter-spacing:.02em;text-decoration:none;border:2px solid var(--o);background:var(--o);color:var(--ink);cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{background:#ff6142;transform:translateY(-1px)}
+.btn.line{background:transparent;color:#fff;border-color:#fff}
+.btn.line:hover{background:#fff;color:var(--ink)}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.dark:hover{background:#000}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--ink);color:#fff;border-bottom:1px solid #2c2c2c}
+.top .wrap{display:flex;align-items:center;gap:1.5rem;height:68px}
+.logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-weight:900;font-stretch:125%;font-size:1.15rem;letter-spacing:.01em;text-transform:uppercase}
+.logo b{background:var(--o);color:var(--ink);padding:.05em .3em}
+.top nav{display:flex;gap:1.6rem;margin-left:auto;font-weight:600;font-size:.98rem}
+.top nav a{text-decoration:none;color:var(--on-2)}
+.top nav a:hover{color:#fff}
+.top-call{display:inline-flex;align-items:center;gap:.5rem;font-weight:800;font-stretch:110%;text-decoration:none;white-space:nowrap}
+.top-call svg{color:var(--o)}
+@media (width<=900px){.top nav{display:none}.top-call{margin-left:auto}}
+@media (width<=420px){.top-call span{display:none}.top-call{width:48px;height:48px;justify-content:center;border:2px solid #3a3a3a}}
+
+/* hero */
+.hero{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{padding:5rem 0 4.5rem;display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:3.5rem;align-items:end}
+.kick{display:inline-flex;align-items:center;gap:.6rem;font-weight:700;font-size:.92rem;letter-spacing:.12em;text-transform:uppercase;color:var(--on-2)}
+.kick::before{content:"";width:28px;height:4px;background:var(--o)}
+.hero h1{margin-top:1.3rem;font-size:clamp(2.6rem,5.6vw,4.8rem);line-height:.95;overflow-wrap:break-word}
+.hero h1 em{display:block;font-style:normal;color:var(--o);margin-top:.12em}
+.hero .lead{margin-top:1.6rem;max-width:40rem;font-size:1.2rem;color:var(--on)}
+.cta{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.8rem}
+.rate{margin-top:1.6rem;display:flex;align-items:center;gap:.7rem;color:var(--on-2);font-size:1rem}
+.stars{display:inline-flex;gap:2px;color:#ffc531}
+.stars svg{width:18px;height:18px}
+.clock{border:2px solid #333;padding:1.6rem 1.5rem;background:#1b1b1b}
+.clock .lbl{font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--on-2)}
+.clock .big{display:block;margin-top:.6rem;font-weight:900;font-stretch:125%;font-size:3.6rem;line-height:1;letter-spacing:-.02em}
+.clock .big span{color:var(--o)}
+.clock .days{margin-top:.4rem;font-weight:700;color:var(--on)}
+.status{margin-top:1.2rem;padding-top:1.1rem;border-top:1px solid #333;display:flex;align-items:center;gap:.6rem;font-weight:600;font-size:.98rem}
+.dot{width:10px;height:10px;border-radius:50%;background:#8a847d;flex:none}
+.open .dot{background:var(--ok);box-shadow:0 0 0 4px #3ccf7a33}
+@media (width<=900px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:2.5rem;padding:3.2rem 0 3.4rem}.hero h1{font-stretch:100%;font-size:clamp(2.1rem,9.6vw,3.4rem)}.clock{max-width:420px}}
+@media (width<=600px){.cta .btn{width:100%}}
+
+/* strip */
+.strip{background:var(--o);color:var(--ink)}
+.strip ul{list-style:none;margin:0;padding:1.4rem 0;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.strip li{font-weight:800;font-stretch:115%;text-transform:uppercase;font-size:1.02rem;line-height:1.2;display:flex;gap:.6rem;align-items:center}
+.strip li::before{content:"";width:9px;height:9px;background:var(--ink);flex:none}
+@media (width<=900px){.strip ul{grid-template-columns:1fr 1fr}}
+
+/* sections */
+.sec{padding:6rem 0}
+.sec-head{max-width:46rem;margin-bottom:3rem}
+.sec-head .kick{color:var(--o-ink)}
+.sec-head h2{margin-top:1rem;font-size:clamp(1.8rem,4.2vw,3.3rem);overflow-wrap:break-word}
+.sec-head p{margin-top:1.1rem;color:var(--mut);font-size:1.12rem}
+@media (width<=600px){.sec{padding:4rem 0}}
+
+.svc{list-style:none;margin:0;padding:0;border-top:3px solid var(--ink)}
+.svc li{display:grid;grid-template-columns:90px minmax(0,1fr) minmax(0,1.2fr);gap:2rem;align-items:baseline;padding:1.7rem 0;border-bottom:1px solid var(--line)}
+.svc .n{font-weight:900;font-stretch:125%;font-size:2.4rem;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--o-ink)}
+.svc h3{font-size:1.55rem}
+.svc p{color:var(--mut)}
+.svc li.hot{background:var(--soft);margin:0 -1.5rem;padding-inline:1.5rem;border-bottom-color:transparent}
+.svc .tag{display:inline-block;margin-top:.6rem;background:var(--ink);color:#fff;font-weight:700;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;padding:.25rem .55rem}
+@media (width<=800px){.svc li{grid-template-columns:56px 1fr;gap:.4rem 1rem}.svc .n{font-size:1.8rem;grid-row:span 2}.svc li.hot{margin:0 -1rem;padding-inline:1rem}}
+
+/* steps */
+.steps-sec{background:var(--o);color:var(--ink)}
+.steps-sec .kick{color:var(--ink)}
+.steps-sec .kick::before{background:var(--ink)}
+.steps-sec .sec-head p{color:#2a1510}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;counter-reset:s}
+.steps li{background:var(--ink);color:#fff;padding:2rem 1.7rem 2.1rem;counter-increment:s;position:relative}
+.steps li::before{content:counter(s);display:block;font-weight:900;font-stretch:125%;font-size:3.2rem;line-height:1;color:var(--o)}
+.steps h3{margin-top:1rem;font-size:1.35rem}
+.steps p{margin-top:.7rem;color:var(--on-2)}
+@media (width<=860px){.steps{grid-template-columns:1fr}}
+
+/* reviews */
+.rev-sec{background:var(--ink);color:#fff}
+.rev-sec .sec-head p{color:var(--on-2)}
+.rev-top{display:flex;align-items:flex-end;gap:1.5rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.rev-top .score{font-weight:900;font-stretch:125%;font-size:5rem;line-height:.85}
+.rev-top .stars svg{width:24px;height:24px}
+.rev-top a{color:#fff;font-weight:700}
+.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
+.q{margin:0;background:var(--ink-2);padding:1.9rem 1.8rem;border-left:5px solid var(--o)}
+.q blockquote{margin:0;font-size:1.12rem;line-height:1.55}
+.q figcaption{margin-top:1rem;color:var(--on-2);font-weight:600;font-size:.95rem}
+@media (width<=800px){.quotes{grid-template-columns:1fr}}
+
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3rem;align-items:start}
+.card{border:3px solid var(--ink);padding:2rem}
+.card h3{font-size:1.35rem}
+.card address{font-style:normal;margin-top:1rem;font-size:1.15rem;line-height:1.5}
+.card .links{margin-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;font-weight:700}
+.card .links a{color:var(--o-ink)}
+table.hours{width:100%;margin-top:1.6rem;border-collapse:collapse;font-size:1.05rem}
+.hours th,.hours td{text-align:left;padding:.6rem 0;border-top:1px solid var(--line);font-weight:500}
+.hours td{text-align:right}
+.hours tr.today th,.hours tr.today td{font-weight:800}
+.hours tr.today th::after{content:" · tänään";font-weight:500;color:var(--mut)}
+.wa-form{background:var(--soft);padding:2rem}
+.wa-form h3{font-size:1.35rem}
+.wa-form p.i{margin-top:.6rem;color:var(--mut)}
+.f{margin-top:1.1rem;display:grid;gap:.4rem}
+.f label{font-weight:700;font-size:.98rem}
+.f input,.f textarea{font:inherit;font-size:1.05rem;padding:.8rem .9rem;border:2px solid #cfc9c2;background:#fff;color:var(--ink);border-radius:0;width:100%}
+.f input:focus,.f textarea:focus{border-color:var(--ink);outline:none}
+.f textarea{min-height:130px;resize:vertical}
+.plate{text-transform:uppercase;font-weight:800;font-stretch:115%;letter-spacing:.06em}
+.wa-form .btn{margin-top:1.3rem;width:100%}
+.err{color:#b3200a;font-weight:600;font-size:.95rem;min-height:1.2em}
+@media (width<=860px){.contact{grid-template-columns:1fr}}
+
+.foot{background:#0c0c0c;color:var(--on-2);padding:2.6rem 0 6rem;font-size:.95rem}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+.foot b{color:#fff}
+@media (width>900px){.foot{padding-bottom:2.6rem}}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;grid-template-columns:1fr 1fr;gap:.5rem;padding:.6rem;background:var(--ink);border-top:1px solid #333}
+.mbar .btn{min-height:50px;font-size:.95rem;padding:.5rem}
+@media (width<=900px){.mbar{display:grid}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-ph" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#"><b>AAA</b> Autokorjaamo</a>
+    <nav aria-label="Päävalikko">
+      <a href="#palvelut">Palvelut</a>
+      <a href="#hinta">Hinta-arvio</a>
+      <a href="#arviot">Arviot</a>
+      <a href="#yhteys">Yhteystiedot</a>
+    </nav>
+    <a class="top-call" href="tel:+358405735202" aria-label="Soita 040 573 5202"><svg aria-hidden="true"><use href="#i-ph"/></svg><span>040 573 5202</span></a>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div>
+      <p class="kick">Tattarisuo, Helsinki</p>
+      <h1 id="h1">Autokorjaamo Tattarisuolla. <em>Auki arkisin kuuteen asti.</em></h1>
+      <p class="lead">Teemme huollot, katsastushuollot, renkaanvaihdot, pakoputken pikakorjaukset sekä kori- ja ruostekorjaukset. Soita tai laita WhatsApp-viesti, niin sovitaan aika.</p>
+      <div class="cta">
+        <a class="btn" href="tel:+358405735202"><svg aria-hidden="true"><use href="#i-ph"/></svg>Soita 040 573 5202</a>
+        <a class="btn line" href="https://wa.me/358405735202" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp-viesti<span class="sr"> (avautuu uuteen välilehteen)</span></a>
+      </div>
+      <p class="rate"><span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>4,7 / 5 · 255 arviota Googlessa</p>
+    </div>
+    <div class="clock">
+      <p class="lbl">Aukioloajat</p>
+      <p class="big">9<span>–</span>18</p>
+      <p class="days">maanantaista perjantaihin</p>
+      <p class="status" data-status><span class="dot" aria-hidden="true"></span><span data-status-text>Ma–pe 9–18</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="strip" aria-label="Lyhyesti">
+  <div class="wrap">
+    <ul>
+      <li>Vuodesta 1995</li>
+      <li>Jäähdytintie 8</li>
+      <li>Hinta-arvio ennen korjausta</li>
+      <li>WhatsApp 040 573 5202</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="palvelut" aria-labelledby="palv-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kick">Palvelut</p>
+      <h2 id="palv-h">Mitä teemme</h2>
+      <p>Jos et ole varma, mitä autossa on vialla, soita tai laita viesti, niin selvitetään se yhdessä.</p>
+    </div>
+    <ol class="svc">
+      <li><span class="n" aria-hidden="true">01</span><h3>Huollot ja öljynvaihdot</h3><p>Määräaikaishuollot ja öljynvaihdot. Kerro auton merkki ja malli, niin saat hinta-arvion etukäteen.</p></li>
+      <li><span class="n" aria-hidden="true">02</span><h3>Katsastushuolto</h3><p>Käymme auton läpi ennen katsastusta ja korjaamme viat, ettei katsastuksessa tule yllätyksiä.</p></li>
+      <li class="hot"><span class="n" aria-hidden="true">03</span><h3>Pakoputken pikakorjaus</h3><p>Pakoputki alkoi päristä tai irtosi? Pakoputken korjaus on meillä pikatyö.<br><span class="tag">Pikatyö</span></p></li>
+      <li><span class="n" aria-hidden="true">04</span><h3>Renkaanvaihto</h3><p>Kesä- ja talvirenkaiden vaihto. Soita ensin, niin kerromme, milloin auto mahtuu vuoroon.</p></li>
+      <li><span class="n" aria-hidden="true">05</span><h3>Kori- ja ruostekorjaukset</h3><p>Korjaamme ruostevauriot ja koriosat.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec steps-sec" id="hinta" aria-labelledby="hinta-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kick">Hinta-arvio</p>
+      <h2 id="hinta-h">Tiedät hinnan ennen kuin korjaamme</h2>
+      <p>Saat hinta-arvion ennen kuin työ alkaa, ja korjaamme vasta, kun hinta sopii sinulle.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Ota yhteyttä</h3><p>Soita, laita WhatsApp-viesti tai tule käymään. Kerro, mitä autossa on vialla.</p></li>
+      <li><h3>Saat hinta-arvion</h3><p>Katsomme vian ja kerromme hinnan. Tarvittaessa lähetämme kuvat viasta WhatsAppiin.</p></li>
+      <li><h3>Korjaamme sovitusti</h3><p>Korjaamme sen, mistä sovittiin, ja varaosat hankimme puolestasi.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec rev-sec" id="arviot" aria-labelledby="arv-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kick">Arviot</p>
+      <h2 id="arv-h">Asiakkaat Googlessa</h2>
+    </div>
+    <div class="rev-top">
+      <span class="score">4,7</span>
+      <div>
+        <span class="stars" role="img" aria-label="4,7 tähteä viidestä"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
+        <p>255 arviota · <a href="https://www.google.com/maps/search/?api=1&amp;query=AAA%20Autokorjaamo%20J%C3%A4%C3%A4hdytintie%208%20Helsinki" target="_blank" rel="noopener">Lue arviot Googlessa<span class="sr"> (avautuu uuteen välilehteen)</span></a></p>
+      </div>
+    </div>
+    <div class="quotes">
+      <figure class="q"><blockquote>Sain selkeät kuvat WhatsAppiin Fiestan takapään kolinoiden aiheuttajasta ennen korjausta ja korjauksen hinta-arvion. Lopullinen hinta jopa alitti arvioidut kustannukset.</blockquote><figcaption>Kari N.</figcaption></figure>
+      <figure class="q"><blockquote>Hinnat oli reilut eikä tullut mitään yllätyksiä. Kaikki hoitui just niin kuin sovittiin.</blockquote><figcaption>Abdi J.</figcaption></figure>
+      <figure class="q"><blockquote>Hyvää, nopeaa ja loistavaa palvelua jopa ilman ajan varausta!</blockquote><figcaption>Mikko L.</figcaption></figure>
+      <figure class="q"><blockquote>Ei voi kun suositella, jos haet merkkiliikkeen tasoista jälkeä paljon halvemmalla!</blockquote><figcaption>Elias H.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="yhteys" aria-labelledby="yht-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kick">Yhteystiedot</p>
+      <h2 id="yht-h">Tule käymään Tattarisuolle</h2>
+    </div>
+    <div class="contact">
+      <div class="card">
+        <h3>AAA Autokorjaamo</h3>
+        <address>Jäähdytintie 8<br>00770 Helsinki</address>
+        <p class="links">
+          <a href="tel:+358405735202">040 573 5202</a>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=J%C3%A4%C3%A4hdytintie%208%2C%2000770%20Helsinki" target="_blank" rel="noopener">Reittiohjeet<span class="sr"> (avautuu uuteen välilehteen)</span></a>
+        </p>
+        <table class="hours" data-hours>
+          <caption class="sr">Aukioloajat</caption>
+          <tr data-d="1 2 3 4 5"><th scope="row">Ma–pe</th><td>9–18</td></tr>
+          <tr data-d="6 0"><th scope="row">La–su</th><td>Suljettu</td></tr>
+        </table>
+      </div>
+      <form class="wa-form" id="viesti" novalidate>
+        <h3>Kysy hintaa WhatsAppilla</h3>
+        <p class="i">Kirjoita rekisterinumero ja mitä autolle pitäisi tehdä. Viesti aukeaa WhatsAppiin valmiina, ja voit liittää mukaan kuvan.</p>
+        <div class="f"><label for="w-plate">Rekisterinumero</label><input class="plate" id="w-plate" name="rek" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="10" placeholder="ABC-123"></div>
+        <div class="f"><label for="w-msg">Mitä autolle pitäisi tehdä?</label><textarea id="w-msg" name="msg" aria-describedby="w-err" placeholder="Esim. pakoputki pärisee tai öljynvaihto"></textarea><span class="err" id="w-err" aria-live="polite"></span></div>
+        <button class="btn dark" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg>Avaa viesti WhatsAppissa</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span><b>AAA Autokorjaamo</b> · Jäähdytintie 8, 00770 Helsinki · 040 573 5202</span>
+    <span>Esikatseluversio</span>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn" href="tel:+358405735202"><svg aria-hidden="true"><use href="#i-ph"/></svg>Soita</a>
+  <a class="btn line" href="https://wa.me/358405735202" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp<span class="sr"> (avautuu uuteen välilehteen)</span></a>
+</div>
+
+<script>
+(function(){
+  var HOURS={1:[9,18],2:[9,18],3:[9,18],4:[9,18],5:[9,18]};
+  var DAYS=["sunnuntaina","maanantaina","tiistaina","keskiviikkona","torstaina","perjantaina","lauantaina"];
+  function hel(){var p={};new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Helsinki",year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(new Date()).forEach(function(x){p[x.type]=+x.value});var d=new Date(Date.UTC(p.year,p.month-1,p.day));return{d:d,w:d.getUTCDay(),m:p.hour*60+p.minute}}
+  function easter(y){var a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*m+114)/31),da=(h+l-7*m+114)%31+1;return Date.UTC(y,mo-1,da)}
+  function holiday(d){var md=(d.getUTCMonth()+1)+"-"+d.getUTCDate(),t=d.getTime(),E=easter(d.getUTCFullYear()),D=864e5;
+    if(["1-1","1-6","5-1","12-6","12-24","12-25","12-26"].indexOf(md)>-1)return true;
+    if(t===E-2*D||t===E+D||t===E+39*D)return true;
+    return d.getUTCMonth()===5&&d.getUTCDay()===5&&d.getUTCDate()>=19&&d.getUTCDate()<=25}
+  function range(d){return holiday(d)?null:HOURS[d.getUTCDay()]||null}
+  function paint(){var n=hel(),r=range(n.d),txt,open=false;
+    if(r&&n.m>=r[0]*60&&n.m<r[1]*60){open=true;txt="Auki nyt · suljemme klo "+r[1]}
+    else if(r&&n.m<r[0]*60){txt="Suljettu · avaamme tänään klo "+r[0]}
+    else{for(var i=1;i<9;i++){var d=new Date(n.d.getTime()+i*864e5),q=range(d);if(q){txt=(holiday(n.d)?"Suljettu tänään (pyhä)":"Suljettu")+" · avaamme "+(i===1?"huomenna":DAYS[d.getUTCDay()])+" klo "+q[0];break}}}
+    document.querySelectorAll("[data-status]").forEach(function(el){el.classList.toggle("open",open);el.querySelector("[data-status-text]").textContent=txt});
+    document.querySelectorAll("[data-hours] tr").forEach(function(tr){tr.classList.toggle("today",tr.getAttribute("data-d").split(" ").indexOf(String(n.w))>-1)})}
+  paint();setInterval(paint,60000);
+
+  var f=document.getElementById("viesti"),pl=document.getElementById("w-plate"),msg=document.getElementById("w-msg"),err=document.getElementById("w-err");
+  pl.addEventListener("blur",function(){var v=pl.value.toUpperCase().replace(/\s+/g,""),m=v.match(/^([A-ZÅÄÖ]{1,3})-?(\d{1,3})$/);pl.value=m?m[1]+"-"+m[2]:v});
+  f.addEventListener("submit",function(e){e.preventDefault();
+    if(!msg.value.trim()){err.textContent="Kerro lyhyesti, mitä autolle pitäisi tehdä.";msg.setAttribute("aria-invalid","true");msg.focus();return}
+    err.textContent="";msg.removeAttribute("aria-invalid");
+    var t="Hei! "+(pl.value?"Auto "+pl.value+". ":"")+msg.value.trim();
+    window.open("https://wa.me/358405735202?text="+encodeURIComponent(t),"_blank","noopener")});
+})();
+</script>
+</body>
+</html>

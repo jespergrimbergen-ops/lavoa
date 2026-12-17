@@ -35,6 +35,8 @@
     "addressLocality": "Helsinki",
     "addressCountry": "FI"
   },
+  "geo": { "@type": "GeoCoordinates", "latitude": 60.2307374, "longitude": 24.8647048 },
+  "image": "https://www.helsinkiautohuolto.fi/kuvat/mekaanikko-1300.jpg",
   "openingHoursSpecification": [
     { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "09:00", "closes": "14:00" },
     { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "09:00", "closes": "12:00" }
@@ -162,26 +164,26 @@ p{margin:0}
 .star-part > span{position:absolute;top:0;left:0;bottom:0;width:70%;overflow:hidden;color:#f5b301}
 .rating-inline{display:inline-flex;align-items:center;gap:.5rem}
 
-.today{background:#fff;color:var(--ink);border-radius:4px;padding:1.75rem;box-shadow:0 30px 60px -30px #000c;position:relative}
-.today::before{content:"";position:absolute;left:0;top:0;width:100%;height:6px;background:var(--ink)}
-.today h2{font-size:1.5rem;letter-spacing:.02em}
-.today-status{display:flex;align-items:center;gap:.6rem;margin-top:.9rem;padding:.75rem .9rem;background:var(--paper);border-radius:3px;font-weight:600}
-.today-status .dot{width:11px;height:11px}
-.today dl{margin:1.1rem 0 0;display:grid;gap:.95rem}
-.today dt{font-family:var(--head);font-weight:600;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.today dd{margin:.15rem 0 0;font-size:1.05rem}
-.today dd a{font-weight:600}
-.today .note{margin-top:1.25rem;padding-top:1.1rem;border-top:1px solid var(--line);font-size:.98rem;color:var(--muted)}
-.today .note strong{color:var(--ink)}
+.hero-photo{position:relative;margin:0;aspect-ratio:4/5;background:#111;box-shadow:0 30px 60px -30px #000c;outline:6px solid #fff;outline-offset:-6px}
+.hero-photo::before{content:"";position:absolute;left:-14px;top:-14px;width:70px;height:70px;border-left:6px solid #fff;border-top:6px solid #fff;z-index:1}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.hero-chip{position:absolute;left:1rem;right:1rem;bottom:1rem;background:#fff;color:var(--ink);padding:.85rem 1rem;display:grid;gap:.2rem;box-shadow:0 14px 30px -14px #000a}
+.chip-status{display:flex;align-items:center;gap:.55rem;font-size:1.02rem}
+.chip-status .dot{width:11px;height:11px}
+.chip-addr{font-size:.95rem;color:var(--muted);padding-left:1.2rem}
+.chip-addr a{color:var(--ink);font-weight:600}
 @media (width<=960px){
   .hero::before{width:100%;height:120px;top:auto;bottom:0;clip-path:polygon(0 45%,100% 0,100% 100%,0 100%)}
   .hero .wrap{grid-template-columns:minmax(0,1fr);gap:2.5rem;padding:3rem 0 3.5rem}
+  .hero-photo{aspect-ratio:3/2}
+  .hero-photo::before{display:none}
 }
 @media (width<=600px){
   .hero .wrap{padding:2.25rem 0 3rem}
   .hero .lead{font-size:1.1rem}
   .plate-form .btn{width:100%}
-  .today{padding:1.4rem}
+  .hero-chip{left:.6rem;right:.6rem;bottom:.6rem;padding:.7rem .8rem}
+  .chip-addr{font-size:.9rem}
 }
 
 /* ---------- luvut ---------- */
@@ -213,8 +215,7 @@ p{margin:0}
 .price .amount .eur{font-size:1.6rem}
 .price.quote{border-top-color:var(--red)}
 .price.quote .link{margin-top:auto;padding-top:1rem;font-size:1.1rem}
-.price-notes{margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between}
-.price-notes p{color:var(--muted);max-width:42rem}
+.price-note{margin-top:1.4rem;color:var(--muted);max-width:42rem}
 @media (width<=900px){.prices{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .price h3{overflow-wrap:break-word}
 .price.quote .link{white-space:nowrap}
@@ -230,7 +231,12 @@ p{margin:0}
 .service.hl .tag{color:#ff8a80}
 .service h3{font-size:1.85rem;margin-top:.5rem}
 .service p{margin-top:1rem;color:#46433d}
-.service .btn{margin-top:auto;align-self:flex-start}
+.service .btn,.service .link{margin-top:auto;align-self:flex-start}
+.service .link{font-size:1.08rem}
+.head-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:3rem;align-items:end;margin-bottom:2.75rem}
+.head-split .section-head{margin-bottom:0}
+.head-photo img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:50% 40%}
+@media (width<=960px){.head-split{grid-template-columns:1fr;gap:2rem}}
 .service .spacer{flex:1;min-height:1.5rem}
 @media (width<=960px){.services{grid-template-columns:1fr}}
 
@@ -354,7 +360,7 @@ p{margin:0}
 
 /* alatunniste */
 .foot{background:var(--ink);color:var(--on-night-2);padding:4rem 0 calc(2rem + env(safe-area-inset-bottom))}
-.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2.5rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:2.5rem}
 .foot .brand{color:#fff}
 .foot h2{font-size:1rem;letter-spacing:.14em;color:#fff}
 .foot p,.foot address{font-style:normal;margin-top:.9rem;line-height:1.7}
@@ -363,7 +369,6 @@ p{margin:0}
 .foot th,.foot td{padding:.3rem 0;font-weight:400;text-align:left}
 .foot td{text-align:right}
 .foot-bottom{margin-top:3rem;padding-top:1.5rem;border-top:1px solid #ffffff1f;display:flex;flex-wrap:wrap;gap:.75rem 2rem;justify-content:space-between;font-size:.92rem}
-@media (width<=860px){.foot-grid{grid-template-columns:1fr 1fr}.foot-grid > :first-child{grid-column:1/-1}}
 @media (width<=520px){.foot-grid{grid-template-columns:1fr}}
 
 /* mobiilin toimintopalkki */
@@ -434,15 +439,16 @@ p{margin:0}
       </div>
     </div>
 
-    <div class="today">
-      <h2 id="today-title">Korjaamo tänään</h2>
-      <p class="today-status" data-status><span class="dot" aria-hidden="true"></span><span data-status-text>Ma–to 9–14, pe 9–12</span></p>
-      <dl>
-        <div><dt>Osoite</dt><dd>Päiväläisentie 2, 00390 Helsinki<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=P%C3%A4iv%C3%A4l%C3%A4isentie%202%2C%2000390%20Helsinki" target="_blank" rel="noopener">Reittiohjeet<span class="sr-only"> (avautuu uuteen välilehteen)</span></a></dd></div>
-        <div><dt>Puhelin</dt><dd><a href="tel:+358406617027">040 661 7027</a></dd></div>
-        <div><dt>Sähköposti</dt><dd><a href="mailto:asiakaspalvelu@helsinkiautohuolto.fi">asiakaspalvelu@helsinkiautohuolto.fi</a></dd></div>
-      </dl>
-      <p class="note"><strong>Pikahuolto:</strong> yksi kolmesta nosturista on aina vapaana kiireellisiä töitä varten.</p>
+    <figure class="hero-photo">
+      <picture>
+        <source type="image/webp" srcset="kuvat/mekaanikko-800.webp 800w, kuvat/mekaanikko-1300.webp 1300w" sizes="(width<=960px) 100vw, 480px">
+        <img src="kuvat/mekaanikko-800.jpg" srcset="kuvat/mekaanikko-800.jpg 800w, kuvat/mekaanikko-1300.jpg 1300w" sizes="(width<=960px) 100vw, 480px" width="1300" height="867" alt="Mekaanikko työskentelee nostetun auton alla" fetchpriority="high">
+      </picture>
+      <figcaption class="hero-chip">
+        <span class="chip-status" data-status><span class="dot" aria-hidden="true"></span><b data-status-text>Ma–to 9–14, pe 9–12</b></span>
+        <span class="chip-addr">Päiväläisentie 2, Konala · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=P%C3%A4iv%C3%A4l%C3%A4isentie%202%2C%2000390%20Helsinki" target="_blank" rel="noopener">Reittiohjeet<span class="sr-only"> (avautuu uuteen välilehteen)</span></a></span>
+      </figcaption>
+    </figure>
     </div>
   </div>
 </section>
@@ -476,47 +482,49 @@ p{margin:0}
       <li class="price quote"><h3>Ilmastointi&shy;huolto</h3><a class="link" href="#tarjous" data-topic="Ilmastointihuolto">Pyydä tarjous <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
       <li class="price quote"><h3>Opetus&shy;polkimen asennus</h3><a class="link" href="#tarjous" data-topic="Opetuspolkimen asennus">Pyydä tarjous <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
     </ul>
-    <div class="price-notes">
-      <p>Lopullinen hinta riippuu automallista ja osista. Saat aina tarjouksen, jossa työ ja osat on eritelty, ennen kuin työhön ryhdytään.</p>
-      <a class="btn" href="#tarjous">Pyydä tarjous <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    </div>
+    <p class="price-note">Lopullinen hinta riippuu automallista ja osista. Saat aina tarjouksen, jossa työ ja osat on eritelty, ennen kuin työhön ryhdytään.</p>
   </div>
 </section>
 
 <section class="section white" id="palvelut" aria-labelledby="palvelut-title">
   <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Palvelut</p>
-      <h2 id="palvelut-title">Huollot, korjaukset ja pikahuolto</h2>
-      <p>Hyvää jälkeä edulliseen hintaan. Ammattitaitoiset automekaanikkomme huoltavat ja korjaavat kaikki automerkit.</p>
+    <div class="head-split">
+      <div class="section-head">
+        <p class="eyebrow">Palvelut</p>
+        <h2 id="palvelut-title">Huollot, korjaukset ja pikahuolto</h2>
+        <p>Hyvää jälkeä edulliseen hintaan. Ammattitaitoiset automekaanikkomme huoltavat ja korjaavat kaikki automerkit.</p>
+      </div>
+      <picture class="head-photo">
+        <source type="image/webp" srcset="kuvat/moottori-800.webp 800w, kuvat/moottori-1300.webp 1300w" sizes="(width<=960px) 100vw, 560px">
+        <img src="kuvat/moottori-800.jpg" srcset="kuvat/moottori-800.jpg 800w, kuvat/moottori-1300.jpg 1300w" sizes="(width<=960px) 100vw, 560px" width="1300" height="866" alt="Mekaanikko kiristää osaa auton moottoritilassa" loading="lazy">
+      </picture>
     </div>
     <div class="services">
       <article class="service">
         <p class="tag">Määräaikaishuolto</p>
         <h3>Autohuollot</h3>
-        <p>Autojen huollot ovat meille yhtä arkipäivää kuin se, että aurinko nousee aamulla. Vahva kokemus ja taito takaavat, että autosi huolto on laadukas. Laadun lisäksi saat huollon meiltä todennäköisesti edullisemmin.</p>
-        <p>Mekaanikkotiimimme hoitaa yli 300 autoa vuodessa. Hyvin neuvotellut ostohinnat laadukkaisiin varaosiin ja hyvin organisoidut työprosessit takaavat sinulle edullisen hinnan ja laadukkaan tuloksen.</p>
-        <p>Jos suunnittelet autohuoltoa, pyydä tarjous ennen kuin päätät, missä autosi huollatat.</p>
+        <p>Autojen huollot ovat meille yhtä arkipäivää kuin se, että aurinko nousee aamulla. Mekaanikkotiimimme hoitaa yli 300 autoa vuodessa, ja vahva kokemus takaa, että huolto on laadukas.</p>
+        <p>Hyvin neuvotellut ostohinnat laadukkaisiin varaosiin ja hyvin organisoidut työprosessit pitävät hinnan edullisena. Pyydä tarjous ennen kuin päätät, missä autosi huollatat.</p>
         <span class="spacer"></span>
-        <a class="btn btn-dark" href="#tarjous" data-topic="Määräaikaishuolto">Pyydä tarjous huollosta <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="link" href="#tarjous" data-topic="Määräaikaishuolto">Pyydä tarjous huollosta <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </article>
       <article class="service">
         <p class="tag">Viat ja vauriot</p>
         <h3>Autokorjaukset</h3>
-        <p>Hyväkään huolto ei aina riitä pitämään autoa kunnossa. Joskus autot rikkoutuvat, ja syynä voi olla kolari tai tekninen vika. Silloin korjaus on tehtävä nopeasti.</p>
-        <p>Meillä on useita nostureita, joten voimme työstää useaa autoa samaan aikaan. Se tehostaa työtä ja tuo säästöä sinulle. Emme laskuta kahvinjuonnista, vaan ainoastaan todellisesta työstä, joka kohdistuu autosi korjaukseen.</p>
-        <p>Korjaustakuu varmistaa, että voit huoletta nauttia elämästä, kun allasi pörisee hyvin huollettu auto.</p>
+        <p>Joskus autot rikkoutuvat, ja syynä voi olla kolari tai tekninen vika. Silloin korjaus on tehtävä nopeasti. Useiden nostureiden ansiosta työstämme montaa autoa yhtä aikaa, mikä tuo säästöä sinulle.</p>
+        <p>Emme laskuta kahvinjuonnista, vaan ainoastaan todellisesta työstä. Korjaustakuu varmistaa, että voit huoletta nauttia elämästä, kun allasi pörisee hyvin huollettu auto.</p>
         <span class="spacer"></span>
-        <a class="btn btn-dark" href="#tarjous" data-topic="Korjaus">Pyydä tarjous korjauksesta <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="link" href="#tarjous" data-topic="Korjaus">Pyydä tarjous korjauksesta <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </article>
       <article class="service hl">
         <p class="tag">Kun on kiire</p>
         <h3>Auton pikahuolto</h3>
-        <p>Korjaamolla on kolme nosturia, ja yhtä niistä pidämme aina vapaana yllättäviä ja kiireellisiä töitä varten. Siksi auton huolto tai korjaus onnistuu meillä usein pikaisestikin.</p>
-        <p>Aikataulu riippuu siitä, mitä huoltoa tai korjausta auto vaatii, sillä eri mekaanikot ovat erikoistuneet eri töihin. Myös osien saatavuus vaikuttaa siihen, kuinka nopeasti auto saadaan kuntoon.</p>
+        <p>Korjaamolla on kolme nosturia, ja yhtä niistä pidämme aina vapaana yllättäviä ja kiireellisiä töitä varten. Siksi huolto tai korjaus onnistuu meillä usein pikaisestikin.</p>
+        <p>Aikatauluun vaikuttavat työn laatu, mekaanikkojen erikoisosaaminen ja osien saatavuus. Soita, niin kerromme heti.</p>
         <span class="spacer"></span>
         <a class="btn" href="tel:+358406617027"><svg aria-hidden="true"><use href="#i-phone"/></svg>Soita 040 661 7027</a>
       </article>
+    </div>
     </div>
   </div>
 </section>
@@ -539,7 +547,6 @@ p{margin:0}
         <p class="eyebrow">Tarjous</p>
         <h2>Näet, mistä maksat</h2>
         <p>Tarjouksessa työn ja osien osuus on eritelty. Näet selkeästi, mitä mikäkin maksaa, ja tiedät, mistä summa muodostuu, ennen kuin mitään tehdään.</p>
-        <a class="btn btn-light" href="#tarjous">Pyydä tarjous <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
       <div class="receipt" role="img" aria-label="Malli tarjouksen rakenteesta: työ, osat ja yhteensä omilla riveillään">
         <span class="receipt-tag" aria-hidden="true">Malli</span>
@@ -566,7 +573,7 @@ p{margin:0}
         <b>4,7</b>
         <span class="stars" role="img" aria-label="4,7 tähteä viidestä"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><span class="star-part" aria-hidden="true"><svg><use href="#i-star"/></svg><span><svg><use href="#i-star"/></svg></span></span></span>
         <p>369 asiakasta on arvioinut palvelumme. Keskiarvo on 4,7 tähteä viidestä.</p>
-        <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Helsinki%20Autohuolto%20P%C3%A4iv%C3%A4l%C3%A4isentie%202%20Helsinki" target="_blank" rel="noopener">Arvostelut Googlessa <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (avautuu uuteen välilehteen)</span></a>
+        <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Helsinki%20Autohuolto%2C%20P%C3%A4iv%C3%A4l%C3%A4isentie%202%2C%2000390%20Helsinki" target="_blank" rel="noopener">Katso arvostelut Googlessa <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (avautuu uuteen välilehteen)</span></a>
       </div>
       <div class="quotes">
         <figure class="quote"><svg class="q" aria-hidden="true"><use href="#i-quote"/></svg><blockquote>Ensimmäistä kertaa tuli olo, että asiakkaasta välitetään. Korjaamo kertoi WhatsApp-videoiden kautta selkeästi korjaustarpeet, ja hinnoittelu oli reilu.</blockquote><figcaption>Paula</figcaption></figure>
@@ -645,7 +652,6 @@ p{margin:0}
       <div class="box">
         <h3><svg aria-hidden="true"><use href="#i-pin"/></svg>Osoite</h3>
         <address>Helsinki Autohuolto<br>Päiväläisentie 2<br>00390 Helsinki (Konala)</address>
-        <p class="small"><a href="tel:+358406617027">040 661 7027</a><br><a href="mailto:asiakaspalvelu@helsinkiautohuolto.fi">asiakaspalvelu@helsinkiautohuolto.fi</a></p>
         <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=P%C3%A4iv%C3%A4l%C3%A4isentie%202%2C%2000390%20Helsinki" target="_blank" rel="noopener">Reittiohjeet <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (avautuu uuteen välilehteen)</span></a>
       </div>
       <div class="box">
@@ -678,9 +684,6 @@ p{margin:0}
       <h2 id="ukk-title">Usein kysyttyä</h2>
     </div>
     <div class="faq-list">
-      <details><summary>Mitä tarjouksessa näkyy?</summary><p>Työn ja osien osuus omilla riveillään. Näet selkeästi, mitä mikäkin maksaa, ja tiedät kokonaishinnan ennen kuin työhön ryhdytään.</p></details>
-      <details><summary>Millainen takuu töillä on?</summary><p>Annamme 12 kuukauden takuun sekä töille että osille.</p></details>
-      <details><summary>Mitä automerkkejä huollatte?</summary><p>Huollamme ja korjaamme kaikki automerkit. Mekaanikoillamme on kokemusta yli 20 vuoden ajalta.</p></details>
       <details><summary>Saanko auton huoltoon nopeasti?</summary><p>Usein kyllä. Pidämme yhden kolmesta nosturista aina vapaana kiireellisiä töitä varten. Aikatauluun vaikuttavat työn laatu ja osien saatavuus, joten soita 040 661 7027, niin kerromme heti.</p></details>
       <details><summary>Miten hinta muodostuu?</summary><p>Laskutamme vain todellisesta työstä, joka kohdistuu autoosi, emme kahvitauoista. Osien hinnat vaihtelevat automerkin ja -mallin mukaan, ja hyvin neuvotellut ostohinnat pitävät ne edullisina.</p></details>
       <details><summary>Voinko tuoda tai hakea auton aukioloaikojen ulkopuolella?</summary><p>Usein voit, sillä korjaamolla on usein joku paikalla aiemmin tai myöhemmin. Ota kuitenkin yhteyttä ennen kuin tulet.</p></details>
@@ -705,14 +708,6 @@ p{margin:0}
           <a href="mailto:asiakaspalvelu@helsinkiautohuolto.fi">asiakaspalvelu@helsinkiautohuolto.fi</a><br>
           Päiväläisentie 2, 00390 Helsinki
         </address>
-      </div>
-      <div>
-        <h2>Aukioloajat</h2>
-        <table>
-          <tr><th scope="row">Ma–to</th><td>9–14</td></tr>
-          <tr><th scope="row">Pe</th><td>9–12</td></tr>
-          <tr><th scope="row">La–su</th><td>Sopimuksen mukaan</td></tr>
-        </table>
       </div>
     </div>
     <div class="foot-bottom">
@@ -887,7 +882,7 @@ p{margin:0}
     f.title = "Kartta: Päiväläisentie 2, 00390 Helsinki";
     f.loading = "lazy";
     f.referrerPolicy = "no-referrer-when-downgrade";
-    f.src = "https://www.google.com/maps?q=" + encodeURIComponent("Päiväläisentie 2, 00390 Helsinki") + "&z=15&output=embed";
+    f.src = "https://www.google.com/maps?q=" + encodeURIComponent("Helsinki Autohuolto, Päiväläisentie 2, 00390 Helsinki") + "&ll=60.2307374,24.8647048&z=16&output=embed";
     var box = document.querySelector("[data-map]");
     box.innerHTML = "";
     box.appendChild(f);

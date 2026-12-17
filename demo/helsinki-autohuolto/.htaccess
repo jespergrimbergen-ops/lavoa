@@ -1,0 +1,8 @@
+# Vanhan Wix-sivuston osoitteet ohjataan pysyvästi (301) uuden etusivun oikeisiin kohtiin.
+# Toimii Apache-palvelimilla. Kansioiden index.html-tiedostot hoitavat ohjauksen muilla palvelimilla.
+RewriteEngine On
+RewriteRule ^hinnasto/?$ /#hinnat [R=301,NE,L]
+RewriteRule ^auton-pikahuolto/?$ /#palvelut [R=301,NE,L]
+RewriteRule ^määräaikaishuolto/?$ /#tarjous [R=301,NE,L]
+RewriteRule ^aukiolo-ajat/?$ /#yhteystiedot [R=301,NE,L]
+RewriteRule ^yritys-ja-aukiolo/?$ /#yhteystiedot [R=301,NE,L]
